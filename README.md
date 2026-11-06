@@ -18,6 +18,9 @@ The three meshes in this repository have coarser resolutions than the
 high-fidelity parent model and are intended for comparative and multi-fidelity
 research. See the parent repository for further technical details and context.
 
+This benchmark is intended for education and research, not operational
+forecasting or safety-critical decisions.
+
 ## High-fidelity output
 
 High-fidelity output data from the parent model is not included in this
