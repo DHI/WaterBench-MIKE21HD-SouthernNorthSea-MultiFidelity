@@ -28,6 +28,18 @@ research. See the parent repository for further technical details and context.
 This benchmark is intended for education and research, not operational
 forecasting or safety-critical decisions.
 
+## Fidelities
+
+The original data has a mesh of 8566 elements. The three coarser models have 3540, 885, and 190 elements, respectively. Each model is generating 2 years of data with output resolution of 30 minutes, equaling 34943 time steps. In all three runs, the same solver settings are used. Note, that for the computation time, the original model was using subdomains, multiple threads and run on a GPU, whereas the coarse models were run on a laptop.
+
+| Mesh | Mesh element size (km) | Output data size (GB) | Computation time (s) | Hardware used |
+|---|---|---|---|---|
+| Original (8566 elements) | 8.0 (1.9–12.7) | 3.61 | 2497 | NVIDIA A40 GPU, 6 MPI subdomains × 4 threads (MIKE 2024) |
+| Mesh3500 (3540 elements) | 12.4 (1.1–75.8) | 1.50 | 8211 | Laptop, Intel Core i7-1365U, 1 subdomain × 1 thread (MIKE 2026) |
+| Mesh900 (885 elements) | 24.8 (2.1–150.5) | 0.38 | 751 | Laptop, Intel Core i7-1365U, 1 subdomain × 1 thread (MIKE 2026) |
+| Mesh200 (190 elements) | 53.5 (6.0–171.7) | 0.09 | 286 | Laptop, Intel Core i7-1365U, 1 subdomain × 1 thread (MIKE 2026) |
+
+
 ## Data overview
 
 <table>
