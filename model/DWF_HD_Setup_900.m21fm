@@ -1,4 +1,4 @@
-// Created     : 2026-11-3 13:37:35
+// Created     : 2026-11-6 15:4:25
 // DLL         : C:\Program Files (x86)\DHI\MIKE Zero\2026\bin\x64\pfs2004.dll
 // Version     : 24.0.2.20020
 
@@ -12,7 +12,7 @@
       transect_end_point = 1.0, 0.0
       transect_npoints = 100
       number_of_meshes = 1
-      file_name = |.\Mesh900_with_bathy.mesh|
+      file_name = |..\input\Mesh900_with_bathy.mesh|
       type_of_reordering = 1
       number_of_domains = 16
       coordinate_type = 'LONG/LAT'
