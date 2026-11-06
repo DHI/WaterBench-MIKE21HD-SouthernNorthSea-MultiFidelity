@@ -39,9 +39,11 @@ The original data has a mesh of 8566 elements. The three coarser models have 354
 | Mesh900 (885 elements) | 24.8 (2.1–150.5) | 0.38 | 751 | Laptop, Intel Core i7-1365U, 1 subdomain × 1 thread (MIKE 2026) |
 | Mesh200 (190 elements) | 53.5 (6.0–171.7) | 0.09 | 286 | Laptop, Intel Core i7-1365U, 1 subdomain × 1 thread (MIKE 2026) |
 
-The figure below shows a comparison of the bathymetry resolved on the different resolution of meshes.
+The figure below shows the different meshes, and the next figure shows a comparison of the model results from these meshes.
 
 ![Comparison of the four meshes: Mesh200, Mesh900, Mesh3500 and the original mesh](figures/meshes_comparison.png)
+
+![Comparison of model results on the four meshes](figures/surface_elevation_comparison.png)
 
 
 ## Data overview
