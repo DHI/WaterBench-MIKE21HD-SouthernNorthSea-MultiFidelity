@@ -167,3 +167,5 @@ output.zip
 #  option (not recommended) you can uncomment the following to ignore the entire idea folder.
 #.idea/
 input/wind.dfs2
+output/Area_3500.dfsu
+output/Area_900.dfsu
