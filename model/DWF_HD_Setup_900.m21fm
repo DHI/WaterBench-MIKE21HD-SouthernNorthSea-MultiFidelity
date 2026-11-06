@@ -1756,7 +1756,7 @@
             Touched = 1
             include = 1
             title = 'Area'
-            file_name = 'Area.dfsu'
+            file_name = 'Area_900.dfsu'
             type = 1
             format = 2
             type_line = 1
@@ -1958,7 +1958,7 @@
             Touched = 1
             include = 1
             title = 'Points'
-            file_name = 'Points.dfs0'
+            file_name = 'Points_900.dfs0'
             type = 1
             format = 0
             type_line = 1
