@@ -37,7 +37,7 @@ forecasting or safety-critical decisions.
   <tbody>
     <tr><td rowspan="2">Meshes</td><td>Low fidelity</td><td>This repository (<a href="input/">input/</a>)</td></tr>
     <tr><td>High fidelity</td><td>This repository (<a href="input/">input/</a>)</td></tr>
-    <tr><td rowspan="2">Model setups</td><td>Low fidelity</td><td>This repository (<a href="model/">model/</a>)</td></tr>
+    <tr><td rowspan="2">Model setups and logs</td><td>Low fidelity</td><td>This repository (<a href="model/">model/</a>)</td></tr>
     <tr><td>High fidelity</td><td>This repository (<a href="model/">model/</a>)</td></tr>
     <tr><td rowspan="2">Input</td><td>Boundary conditions</td><td>This repository (<a href="input/">input/</a>)</td></tr>
     <tr><td>Meteorological forcing</td><td><a href="https://doi.org/10.5281/zenodo.14929387">Zenodo – parent dataset</a></td></tr>
