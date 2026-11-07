@@ -1,0 +1,6 @@
+mikeio==1.7.1
+modelskill>=1.1,<2  # used by code/helper.py and code/compare_models.ipynb; pin to the tested version
+numpy==1.26.4
+pandas==2.2.2
+matplotlib==3.9.0
+ipykernel==6.29.5
