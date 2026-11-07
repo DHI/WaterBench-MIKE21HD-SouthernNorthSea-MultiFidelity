@@ -5,7 +5,7 @@ import zipfile
 import glob
 
 # This is the case name of the WaterBench case, e.g. "MIKE21HD-Oresund"
-case_name = ""
+case_name = "MIKE21HD-SouthernNorthSea-MultiFidelity"
 
 # This is the path where the zip file will be created, e.g. ".publish/MIKE21HD-Oresund-repo.zip"
 # before uploading to github the .zip file should be removed. It will only be uploaded to Zenodo.
@@ -21,7 +21,7 @@ def zip_repo():
             if (
                 not any([fn.startswith(x) for x in [".", "__", "output" + os.sep]])
                 and "__" not in fn
-                and "." in fn
+                and os.path.isfile(fn)  # files only (keeps extension-less files such as LICENSE)
                 and fn not in EXCLUDED_FILES
             ):
                 z.write(fn)
