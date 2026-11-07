@@ -1,12 +1,12 @@
-station,Longitude,Latitude
-NWA,3.135779,53.381352
-IJVA,3.710438,52.883814
-DDW1A,5.36809778213501,54.19771957397461
-F3platform,4.71999979019165,54.84999465942383
-K13a,3.219000101089477,53.21799850463867
-Europlatform,3.2799999713897705,52.0
-J61,2.9438040256500244,53.82324981689453
-Dover,1.3166699409484863,51.11669921875
-Cromer,1.2999999523162842,52.93330001831055
-MO_NN,6.583333015441895,54.0
-DB,-2.987675905227661,49.137184143066406
+station,Longitude,Latitude,crs,vertical_datum
+NWA,3.135779,53.381352,WGS 84 (EPSG:4326),Mean-subtracted zero reference (absolute vertical datum not retained)
+IJVA,3.710438,52.883814,WGS 84 (EPSG:4326),Mean-subtracted zero reference (absolute vertical datum not retained)
+DDW1A,5.36809778213501,54.19771957397461,WGS 84 (EPSG:4326),Mean-subtracted zero reference (absolute vertical datum not retained)
+F3platform,4.71999979019165,54.84999465942383,WGS 84 (EPSG:4326),Mean-subtracted zero reference (absolute vertical datum not retained)
+K13a,3.219000101089477,53.21799850463867,WGS 84 (EPSG:4326),Mean-subtracted zero reference (absolute vertical datum not retained)
+Europlatform,3.2799999713897705,52.0,WGS 84 (EPSG:4326),Mean-subtracted zero reference (absolute vertical datum not retained)
+J61,2.9438040256500244,53.82324981689453,WGS 84 (EPSG:4326),Mean-subtracted zero reference (absolute vertical datum not retained)
+Dover,1.3166699409484863,51.11669921875,WGS 84 (EPSG:4326),Mean-subtracted zero reference (absolute vertical datum not retained)
+Cromer,1.2999999523162842,52.93330001831055,WGS 84 (EPSG:4326),Mean-subtracted zero reference (absolute vertical datum not retained)
+MO_NN,6.583333015441895,54.0,WGS 84 (EPSG:4326),Not applicable (no water-level observations)
+DB,-2.987675905227661,49.137184143066406,WGS 84 (EPSG:4326),Not applicable (no water-level observations)
