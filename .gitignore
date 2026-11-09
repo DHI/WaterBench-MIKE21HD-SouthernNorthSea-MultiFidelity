@@ -167,6 +167,8 @@ output.zip
 #  option (not recommended) you can uncomment the following to ignore the entire idea folder.
 #.idea/
 input/wind.dfs2
-output/Area_3500.dfsu
-output/Area_900.dfsu
-output/Area_200.dfsu
+output/**/Area_*.dfsu
+
+# MIKE run artefacts (results are moved to output/ after a run)
+model/*- Result Files/
+*._spi_
