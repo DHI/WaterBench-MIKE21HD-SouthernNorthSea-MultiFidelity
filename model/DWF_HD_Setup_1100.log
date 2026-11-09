@@ -1,0 +1,764 @@
+// Created    : 2026-11-09 10:46:17
+// Executable : C:\Program Files (x86)\DHI\MIKE Zero\2026\bin\x64\femenginehd.exe
+// Version    : 24.0.2.20020
+
+
+======================= Computing Environment ========================
+  Local machine name              : FRTP-PC1
+  Number of subdomains            : 1
+  Local subdomain id              : -1
+  Specified threads per subdomain : 1
+======================================================================
+
+
+======================================================================
+Target: FemEngineHD
+
+
+
+  Section: SYSTEM ----------------------------------------------------
+
+
+  Section: TIME ------------------------------------------------------
+      start_time : 2022 1 1 0 0 0 
+      time_step_interval : 600
+      number_of_time_steps : 105114
+
+
+  Section: DOMAIN ----------------------------------------------------
+      number_of_dimensions : 2
+      transect : 0
+      number_of_meshes : 1
+      file_name : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity\input\Mesh1100.mesh
+      check_mesh : 1 (default)
+      datum_depth : 0
+      minimum_depth : 3.097626
+      thresshold_depth : 3.097626 (default)
+      number_of_domains : 16
+      type_of_reordering : 1
+
+
+    Section: MATERIAL ------------------------------------------------
+        include_material_zones : 0
+
+
+    Section: INFRASTRUCTURE ------------------------------------------
+        include_building_zones : 0
+        include_road_zones : 0
+
+
+======================= Mesh information - 2D ========================
+  Number of elements         : 1105
+  Number of faces            : 1735
+  Number of nodes            : 631
+  Number of sections         : 3
+  Min x-coordinate (degree)  : -2.4591
+  Max x-coordinate (degree)  : 8.837038
+  Min y-coordinate (degree)  : 49.675121
+  Max y-coordinate (degree)  : 56.001365
+  Min z-coordinate (m)       : -99.41929
+  Max z-coordinate (m)       : 3.097626
+======================================================================
+
+
+===================== Boundary information - 2D ======================
+
+  number                code    number of points     number of faces
+       1                   1                 124                 122
+       2                   2                   8                   7
+       3                   3                  27                  26
+======================================================================
+
+
+  Section: MODULE_SELECTION ------------------------------------------
+      mode_of_hydrodynamic_module : 2
+      hydrodynamic_features : 1
+      fluid_property : 1
+      mode_of_transport_module : 0
+      mode_of_mud_transport_module : 0
+      mode_of_sand_transport_module : 0
+      mode_of_eco_lab_module : 0
+      mode_of_particle_tracking_module : 0
+      mode_of_data_assimilation_module : 0 (default)
+
+
+  Section: HYDRODYNAMIC_MODULE ---------------------------------------
+      mode : 2
+
+
+    Section: EQUATION ------------------------------------------------
+        formulation : 4
+        time_formulation : 2 (default)
+
+
+    Section: TIME ----------------------------------------------------
+        start_time_step : 0
+        time_step_factor : 1
+
+
+    Section: FLOOD_AND_DRY -------------------------------------------
+        type : 2
+        drying_depth : 0.005
+        mass_depth : 0.1
+        wetting_depth_maximum : 0.1 (default)
+        maximum_number_of_iterations : 100 (default)
+
+
+    Section: DEPTH ---------------------------------------------------
+        type : 0
+
+
+    Section: DENSITY -------------------------------------------------
+        type : 0
+
+
+    Section: EDDY_VISCOSITY ------------------------------------------
+        kinematic_viscosity_of_water : 0.000001 (default)
+
+
+      Section: HORIZONTAL_EDDY_VISCOSITY -----------------------------
+          type : 3
+
+
+        Section: SMAGORINSKY_FORMULATION -----------------------------
+            format : 0
+            constant_value : 0.28
+            minimum_eddy_viscosity : 0.000001
+            maximum_eddy_viscosity : 1.E+10
+
+
+    Section: BED_RESISTANCE ------------------------------------------
+        type : 4
+
+
+      Section: MANNING_NUMBER ----------------------------------------
+          format : 0
+          constant_value : 32
+
+
+    Section: VEGETATION ----------------------------------------------
+        type : 0
+
+
+    Section: CORIOLIS ------------------------------------------------
+        type : 2
+
+
+    Section: WIND_FORCING --------------------------------------------
+        type : 1
+        format : 3
+        type_data : 2
+        type_pressure : 1
+        file_name : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity\input\wind.dfs2
+        item_number_for_x_velocity : 1
+        item_number_for_y_velocity : 2
+        item_number_for_pressure : 3
+------------------------- Data File Summary --------------------------
+  Creator: mikeio
+  File   : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity\input\wind.dfs2
+  Title  : 
+
+  Start date  Start time  Sets   Interval  Unit
+  2022-01-01    00:00:00 17520       3600  second
+
+  Axis  Sets   Interval  Axis origin  Unit
+     1    49 16666.7011            0   meter
+     2    51 16666.7011            0   meter
+
+  Dynamic items:
+  Item name            Item type               Minimum    Maximum Unit
+  U                    Wind Velocity        -26.619532    27.1229 meter/sec
+  V                    Wind Velocity        -22.287714  26.968582 meter/sec
+  Mean Sea Level Press Pressure             955.205933 1050.87182 hectopascal
+----------------------------------------------------------------------
+        neutral_pressure : 1013
+        type_of_soft_start : 2
+        soft_time_interval : 0
+
+
+      Section: WIND_FRICTION -----------------------------------------
+          type : 1
+          linear_friction_low : 0.001882
+          linear_speed_low : 7
+          linear_friction_high : 0.0033
+          linear_speed_high : 25
+
+
+    Section: ICE -----------------------------------------------------
+        type : 0
+
+
+    Section: TIDAL_POTENTIAL -----------------------------------------
+        type : 0
+
+
+    Section: PRECIPITATION_EVAPORATION -------------------------------
+        type_of_precipitation : 0
+        type_of_evaporation : 0
+
+
+    Section: INFILTRATION --------------------------------------------
+        type : 0
+
+
+    Section: RADIATION_STRESS ----------------------------------------
+        type : 0
+
+
+    Section: POROSITY ------------------------------------------------
+        type : 0
+
+
+    Section: SOURCES -------------------------------------------------
+        number_of_sources : 0
+
+
+    Section: SOLUTION_TECHNIQUE --------------------------------------
+        additional_settings : 1 (default)
+        scheme_of_time_integration : 1
+        scheme_of_space_discretization_horizontal : 1
+        gradient_calculation : 3 (default)
+        gradient_limiter : 0 (default)
+        face_value_limiter : 2 (default)
+        boundary_correction : 1 (default)
+        type_of_Riemann_solver : 3
+        Riemann_factor : 1
+        type_of_face_depth : 3 (default)
+        gravity_calculation : 2 (default)
+        max_iterations_bed_resistance : 25 (default)
+        type_of_land_condition : 2 (default)
+        type_of_gate_condition : 1 (default)
+        scattered_interpolation : 0 (default)
+        CFL_critical_HD : 0.8
+        dt_min_HD : 0.01
+        dt_max_HD : 30
+        time_stepping_AD : 1 (default)
+        CFL_critical_AD : 0.8
+        dt_min_AD : 0.01
+        dt_max_AD : 30
+        CFL_critical_substeps_AD : 0.8 (default)
+        include_dt_structure_limit : True (default)
+        dt_structure_factor : 1 (default)
+        error_level : 0
+        maximum_number_of_errors : 200
+
+
+    Section: STRUCTURE_MODULE ----------------------------------------
+
+
+    Section: STRUCTURES ----------------------------------------------
+        check_structures : 1 (default)
+
+
+      Section: DIKES -------------------------------------------------
+          number_of_dikes : 0
+          output_of_link_data : 0
+
+
+      Section: GATES -------------------------------------------------
+          number_of_gates : 0
+          output_of_link_data : 0 (default)
+          format_of_link_data : 1 (default)
+
+
+      Section: PIERS -------------------------------------------------
+          format : 0
+          number_of_piers : 0
+
+
+      Section: TURBINES ----------------------------------------------
+          number_of_turbines : 0
+
+
+      Section: SHIP --------------------------------------------------
+
+
+    Section: INFRASTRUCTURE ------------------------------------------
+
+
+    Section: INITIAL_CONDITIONS --------------------------------------
+        type : 1
+        surface_elevation_constant : 0
+        u_velocity_constant : 0
+        v_velocity_constant : 0
+
+
+    Section: BOUNDARY_CONDITIONS -------------------------------------
+        internal_land_boundary_type : 1
+
+
+      Section: CODE_1 ------------------------------------------------
+          type : 1
+
+
+      Section: CODE_2 ------------------------------------------------
+          type : 12
+          type_interpolation_constrain : 0
+          type_of_data : 2 (default)
+          format : 3
+          file_name : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity\input\IJV_BC_South_downsampled.dfs1
+          item_numbers : 2 3 
+          type_of_soft_start : 2
+          soft_time_interval : 0
+          reference_values : 0 0 
+          type_of_time_interpolation : 1
+          method_of_space_interpolation : 1 (default)
+          type_of_space_interpolation : 1
+
+
+        Section: DATA_2 ----------------------------------------------
+            format : 3
+            file_name : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity\input\IJV_BC_South_downsampled.dfs1
+            item_number : 1
+            type_of_soft_start : 2
+            soft_time_interval : 0
+            reference_value : 0
+            type_of_time_interpolation : 1
+            method_of_space_interpolation : 1 (default)
+            type_of_space_interpolation : 1
+          type_of_coriolis_correction : 0
+          type_of_wind_correction : 0
+          type_of_pressure_correction : 0
+          type_of_relaxation : 0 (default)
+          distance : 10000 (default)
+------------------------- Data File Summary --------------------------
+  Creator: mikeio
+  File   : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity\input\IJV_BC_South_downsampled.dfs1
+  Title  : 
+
+  Start date  Start time  Sets   Interval  Unit
+  2021-12-25    00:00:00106123        600  second
+
+  Axis  Sets   Interval  Axis origin  Unit
+     1     9   0.157348            0   meter
+
+  Dynamic items:
+  Item name            Item type               Minimum    Maximum Unit
+  Surface elevation    Surface Elevation     -4.660554   3.993978 meter
+  U velocity           u-velocity component  -1.201235    1.58061 meter/sec
+  V velocity           v-velocity component  -0.831285   1.436973 meter/sec
+----------------------------------------------------------------------
+------------------------- Data File Summary --------------------------
+  Creator: mikeio
+  File   : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity\input\IJV_BC_South_downsampled.dfs1
+  Title  : 
+
+  Start date  Start time  Sets   Interval  Unit
+  2021-12-25    00:00:00106123        600  second
+
+  Axis  Sets   Interval  Axis origin  Unit
+     1     9   0.157348            0   meter
+
+  Dynamic items:
+  Item name            Item type               Minimum    Maximum Unit
+  Surface elevation    Surface Elevation     -4.660554   3.993978 meter
+  U velocity           u-velocity component  -1.201235    1.58061 meter/sec
+  V velocity           v-velocity component  -0.831285   1.436973 meter/sec
+----------------------------------------------------------------------
+
+
+      Section: CODE_3 ------------------------------------------------
+          type : 12
+          type_interpolation_constrain : 0
+          type_of_data : 2 (default)
+          format : 3
+          file_name : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity\input\IJV_BC_North_downsampled.dfs1
+          item_numbers : 2 3 
+          type_of_soft_start : 2
+          soft_time_interval : 0
+          reference_values : 0 0 
+          type_of_time_interpolation : 1
+          method_of_space_interpolation : 1 (default)
+          type_of_space_interpolation : 1
+
+
+        Section: DATA_2 ----------------------------------------------
+            format : 3
+            file_name : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity\input\IJV_BC_North_downsampled.dfs1
+            item_number : 1
+            type_of_soft_start : 2
+            soft_time_interval : 0
+            reference_value : 0
+            type_of_time_interpolation : 1
+            method_of_space_interpolation : 1 (default)
+            type_of_space_interpolation : 1
+          type_of_coriolis_correction : 0
+          type_of_wind_correction : 0
+          type_of_pressure_correction : 0
+          type_of_relaxation : 0 (default)
+          distance : 10000 (default)
+------------------------- Data File Summary --------------------------
+  Creator: mikeio
+  File   : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity\input\IJV_BC_North_downsampled.dfs1
+  Title  : 
+
+  Start date  Start time  Sets   Interval  Unit
+  2021-12-25    00:00:00106123        600  second
+
+  Axis  Sets   Interval  Axis origin  Unit
+     1    16   0.691095            0   meter
+
+  Dynamic items:
+  Item name            Item type               Minimum    Maximum Unit
+  Surface elevation    Surface Elevation       -2.7117   3.423463 meter
+  U velocity           u-velocity component   -0.43107    0.59643 meter/sec
+  V velocity           v-velocity component  -0.666853   0.634181 meter/sec
+----------------------------------------------------------------------
+------------------------- Data File Summary --------------------------
+  Creator: mikeio
+  File   : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity\input\IJV_BC_North_downsampled.dfs1
+  Title  : 
+
+  Start date  Start time  Sets   Interval  Unit
+  2021-12-25    00:00:00106123        600  second
+
+  Axis  Sets   Interval  Axis origin  Unit
+     1    16   0.691095            0   meter
+
+  Dynamic items:
+  Item name            Item type               Minimum    Maximum Unit
+  Surface elevation    Surface Elevation       -2.7117   3.423463 meter
+  U velocity           u-velocity component   -0.43107    0.59643 meter/sec
+  V velocity           v-velocity component  -0.666853   0.634181 meter/sec
+----------------------------------------------------------------------
+
+
+    Section: TEMPERATURE_SALINITY_MODULE -----------------------------
+        temperature_mode : 0
+        salinity_mode : 0
+
+
+    Section: DECOUPLING ----------------------------------------------
+        type : 0
+
+
+    Section: OUTPUTS -------------------------------------------------
+        number_of_outputs : 2
+
+
+      Section: OUTPUT_1 ----------------------------------------------
+          include : 1
+          file_name : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity\model\DWF_HD_Setup_1100.m21fm - Result Files\Area_1100.dfsu
+          title : Area
+          type : 1
+          format : 2
+          delete_value : 1.E-35 (default)
+          flood_and_dry : 2
+          precision : 2 (default)
+          use_end_time : 1
+          first_time_step : 0
+          time_step_frequency : 3
+          number_of_variables : 0 (default)
+          interpolation_type : 1
+
+
+        Section: PARAMETERS_2D ---------------------------------------
+            SURFACE_ELEVATION : 1
+            STILL_WATER_DEPTH : 0
+            BATHYMETRY : 0
+            TOTAL_WATER_DEPTH : 0
+            U_VELOCITY : 1
+            V_VELOCITY : 1
+            P_FLUX : 0
+            Q_FLUX : 0
+            CURRENT_SPEED : 0
+            CURRENT_DIRECTION : 0
+            WIND_U_VELOCITY : 0
+            WIND_V_VELOCITY : 0
+            AIR_PRESSURE : 0
+            PRECIPITATION : 0
+            EVAPORATION : 0
+            BED_RESISTANCE_COEFFICIENT : 0
+            DRAG_COEFFICIENT : 0
+            BED_SHEARSTRESS : 0
+            BED_SHEARSTRESS_X_COMPONENT : 0
+            BED_SHEARSTRESS_Y_COMPONENT : 0
+            EDDY_VISCOSITY : 0
+            FROUDE_NUMBER : 0
+            CFL_NUMBER : 0
+            CONVERGENCE_ANGLE : 0
+            AREA : 0
+          coordinate_type : LONG/LAT
+
+
+        Section: AREA ------------------------------------------------
+            number_of_points : 4
+
+
+          Section: POINT_1 -------------------------------------------
+              x : -2.572061
+              y : 49.611872
+
+
+          Section: POINT_2 -------------------------------------------
+              x : -2.572061
+              y : 56.063249
+
+
+          Section: POINT_3 -------------------------------------------
+              x : 8.949999
+              y : 56.063249
+
+
+          Section: POINT_4 -------------------------------------------
+              x : 8.949999
+              y : 49.611872
+
+
+      Section: OUTPUT_2 ----------------------------------------------
+          include : 1
+          file_name : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity\model\DWF_HD_Setup_1100.m21fm - Result Files\Points_1100.dfs0
+          title : Points
+          type : 1
+          format : 0
+          delete_value : 1.E-35 (default)
+          flood_and_dry : 2
+          precision : 2 (default)
+          use_end_time : 1
+          first_time_step : 0
+          time_step_frequency : 3
+          number_of_variables : 0 (default)
+          interpolation_type : 2
+
+
+        Section: PARAMETERS_2D ---------------------------------------
+            SURFACE_ELEVATION : 1
+            STILL_WATER_DEPTH : 0
+            BATHYMETRY : 0
+            TOTAL_WATER_DEPTH : 0
+            U_VELOCITY : 1
+            V_VELOCITY : 1
+            P_FLUX : 0
+            Q_FLUX : 0
+            CURRENT_SPEED : 0
+            CURRENT_DIRECTION : 0
+            WIND_U_VELOCITY : 0
+            WIND_V_VELOCITY : 0
+            AIR_PRESSURE : 0
+            PRECIPITATION : 0
+            EVAPORATION : 0
+            BED_RESISTANCE_COEFFICIENT : 0
+            DRAG_COEFFICIENT : 0
+            BED_SHEARSTRESS : 0
+            BED_SHEARSTRESS_X_COMPONENT : 0
+            BED_SHEARSTRESS_Y_COMPONENT : 0
+            EDDY_VISCOSITY : 0
+            FROUDE_NUMBER : 0
+            CFL_NUMBER : 0
+            CONVERGENCE_ANGLE : 0
+            AREA : 0
+          coordinate_type : LONG/LAT
+          input_format : 1
+          number_of_points : 10
+
+
+        Section: POINT_1 ---------------------------------------------
+            name : NWA
+            x : 3.135779
+            y : 53.381352
+
+
+        Section: POINT_2 ---------------------------------------------
+            name : IJVA
+            x : 3.710438
+            y : 52.883814
+
+
+        Section: POINT_3 ---------------------------------------------
+            name : DDW1A
+            x : 5.368098
+            y : 54.19772
+
+
+        Section: POINT_4 ---------------------------------------------
+            name : F3platform
+            x : 4.72
+            y : 54.849995
+
+
+        Section: POINT_5 ---------------------------------------------
+            name : K13a
+            x : 3.219
+            y : 53.217999
+
+
+        Section: POINT_6 ---------------------------------------------
+            name : Europlatform
+            x : 3.28
+            y : 52
+
+
+        Section: POINT_7 ---------------------------------------------
+            name : J61
+            x : 2.943804
+            y : 53.82325
+
+
+        Section: POINT_8 ---------------------------------------------
+            name : Dover
+            x : 1.31667
+            y : 51.116699
+
+
+        Section: POINT_9 ---------------------------------------------
+            name : Cromer
+            x : 1.3
+            y : 52.9333
+
+
+        Section: POINT_10 --------------------------------------------
+            name : Lowestoft
+            x : 3.188969
+            y : 1.75
+
+
+====================== Point Output Information ======================
+
+  Element  Domain      x (degree)      y (degree)           z (m)
+
+      786       1      3.13577900     53.38135200    -28.60525850
+      653       1      3.71043800     52.88381400    -29.56875190
+      695       1      5.36809778     54.19771957    -41.46151471
+      676       1      4.71999979     54.84999466    -43.70552012
+      557       1      3.21900010     53.21799850    -28.48793701
+      603       1      3.28000000     52.00000000    -32.30889483
+      803       1      2.94380403     53.82324982    -42.51972747
+       44       1      1.31666990     51.11669900    -12.01635693
+       49       1      1.29999995     52.93330000     -5.41462313
+        0
+======================================================================
+
+Warning: Only 9 points inside domain
+
+
+======================== COMPUTATION STARTED =========================
+
+
+========================= COMPUTATION ENDED ==========================
+
+
+========================= Output Statistics ==========================
+ 
+------------------------- Data File Summary --------------------------
+  Creator: 
+  File   : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity\model\DWF_HD_Setup_1100.m21fm - Result Files\Area_1100.dfsu
+  Title  : Area
+
+  Start date  Start time  Sets   Interval  Unit
+  2022-01-01    00:00:00 35039       1800  second
+
+  Static items:
+  Item name            Item type               Minimum    Maximum Unit
+  Node id              Grid Codes                    1        631 Integer
+  X-coord              Latitude/longitude      -2.4591   8.837038 degree
+  Y-coord              Latitude/longitude    49.675121  56.001365 degree
+  Z-coord              Item geometry 3-dime  -99.41929   3.097626 meter
+  Code                 Grid Codes                    0          3 Integer
+  Element id           Grid Codes                    1       1105 Integer
+  Element type         Grid Codes                   21         21 Integer
+  No of nodes          Grid Codes                    3          3 Integer
+  Connectivity         Grid Codes                    1        631 Integer
+
+  Dynamic items:
+  Item name            Item type               Minimum    Maximum Unit
+  Surface elevation    Surface Elevation       -4.8899   5.095198 meter
+  U velocity           u-velocity component  -1.547718   1.724499 meter/sec
+  V velocity           v-velocity component  -1.646621   2.023486 meter/sec
+----------------------------------------------------------------------
+ 
+------------------------- Data File Summary --------------------------
+  Creator: 
+  File   : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity\model\DWF_HD_Setup_1100.m21fm - Result Files\Points_1100.dfs0
+  Title  : Points
+
+  Start date  Start time  Sets   Interval  Unit
+  2022-01-01    00:00:00 35039       1800  second
+
+  Dynamic items:
+  Item name            Item type               Minimum    Maximum Unit
+  NWA: Surface elevati Surface Elevation     -1.125549   2.114255 meter
+  IJVA: Surface elevat Surface Elevation     -0.901154   2.220522 meter
+  DDW1A: Surface eleva Surface Elevation     -1.092129   2.115764 meter
+  F3platform: Surface  Surface Elevation     -0.796233    1.73095 meter
+  K13a: Surface elevat Surface Elevation     -1.044657   2.112224 meter
+  Europlatform: Surfac Surface Elevation     -1.163165   2.516799 meter
+  J61: Surface elevati Surface Elevation     -1.227972   2.179723 meter
+  Dover: Surface eleva Surface Elevation     -3.047836   3.714505 meter
+  Cromer: Surface elev Surface Elevation     -2.252346   2.652962 meter
+  NWA: U velocity      u-velocity component  -0.398334   0.672937 meter/sec
+  IJVA: U velocity     u-velocity component  -0.333682   0.454887 meter/sec
+  DDW1A: U velocity    u-velocity component  -0.460416   0.683105 meter/sec
+  F3platform: U veloci u-velocity component   -0.51268   0.467924 meter/sec
+  K13a: U velocity     u-velocity component  -0.381024   0.622964 meter/sec
+  Europlatform: U velo u-velocity component  -0.409663    0.64146 meter/sec
+  J61: U velocity      u-velocity component  -0.375609   0.629798 meter/sec
+  Dover: U velocity    u-velocity component  -0.785178   0.985542 meter/sec
+  Cromer: U velocity   u-velocity component   -0.59029   0.754197 meter/sec
+  NWA: V velocity      v-velocity component  -0.713749    0.68785 meter/sec
+  IJVA: V velocity     v-velocity component  -0.603775   0.716219 meter/sec
+  DDW1A: V velocity    v-velocity component  -0.160456    0.31767 meter/sec
+  F3platform: V veloci v-velocity component  -0.227338   0.279891 meter/sec
+  K13a: V velocity     v-velocity component    -0.7117   0.701873 meter/sec
+  Europlatform: V velo v-velocity component  -0.605147   0.736701 meter/sec
+  J61: V velocity      v-velocity component  -0.547743   0.493329 meter/sec
+  Dover: V velocity    v-velocity component  -0.894905   1.139508 meter/sec
+  Cromer: V velocity   v-velocity component  -0.492795   0.427274 meter/sec
+----------------------------------------------------------------------
+ 
+======================================================================
+
+
+================= Hydrodynamic Simulation Diagnostic =================
+ 
+  Shallow water equations
+  -----------------------
+ 
+  Number of time steps        : 2102280
+  Minimum time step (s)       : 30
+  Maximum time step (s)       : 30
+  Average time step (s)       : 30
+======================================================================
+
+
+========================= Simulation Timings =========================
+  ------------------------------------------------------------------
+  Task                                      CPU time    Elapsed time
+  ------------------------------------------------------------------
+  Hydrodynamic Module                        1420.58         1484.91
+    Flow calculations                        1400.30         1469.73
+      Update forcings                          63.22           69.57
+      Solve Shallow Water eq.                1010.47         1050.15
+      Other calculation                       326.61          350.01
+  ------------------------------------------------------------------
+  Total                                      1420.58         1484.91
+  ------------------------------------------------------------------
+======================================================================
+
+
+========================== Overall Timings ===========================
+  ------------------------------------------------------------------
+  Task                                      CPU time    Elapsed time
+  ------------------------------------------------------------------
+  Pre-processing                                0.66            3.16
+  Calculation                                1421.11         1485.61
+  License check                                14.36           15.15
+  Post-processing                              18.14           21.12
+  ------------------------------------------------------------------
+  Total                                      1454.88         1525.52
+  ------------------------------------------------------------------
+======================================================================
+
+
+============================ Memory Usage ============================
+  Peak memory usage (MB)                                      153.07
+======================================================================
+
+
+========================== Parallelization ===========================
+  Number of threads per subdomain : 1
+  Number of subdomains            : 1
+======================================================================
+ 
+  Number of warnings: 1
+ 
+  Normal run completion
