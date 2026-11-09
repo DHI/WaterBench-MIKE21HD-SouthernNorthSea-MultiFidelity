@@ -17,28 +17,28 @@ Excluded from the Zenodo zip (`.publish/zip_repo.py`). Delete it when everything
 
 ## When the simulations finish
 
-- [ ] Move `Area_<mesh>.dfsu` and `Points_<mesh>.dfs0` from `model/DWF_HD_Setup_<mesh>.m21fm - Result Files/` to
+- [x] Move `Area_<mesh>.dfsu` and `Points_<mesh>.dfs0` from `model/DWF_HD_Setup_<mesh>.m21fm - Result Files/` to
       `output/` (done for Mesh300). Keep `DWF_HD_Setup_<mesh>.log` in `model/`. Delete the `- Result Files/` folders
       and `._spi_` files.
 - [ ] `README.md`, Fidelities table: fill in `XX` for output data size (GB, Area + Points) and computation time
       (s, "Overall Timings" total in the log) for Mesh500, Mesh1100 and Mesh3000. Check the hardware column if a run
       was not on the laptop. The README-to-PDF workflow skips rendering while `XX` is present.
 - [ ] `.publish/zenodo_text.md`: replace `~XX GB` with the total size of the output zip.
-- [ ] Run `.preprocessing/make_samples.ipynb` to make `output_sample/Area_{300,500,1100,3000}.dfsu`.
-- [ ] Run `code/compare_models.ipynb` (with `use_sample = True` and `False`). Its saved outputs still show the old
+- [x] Run `.preprocessing/make_samples.ipynb` to make `output_sample/Area_{300,500,1100,3000}.dfsu`.
+- [x] Run `code/compare_models.ipynb` (with `use_sample = True` and `False`). Its saved outputs still show the old
       meshes. This regenerates `figures/surface_elevation_comparison.png`.
 - [ ] Check the skill numbers quoted anywhere outside the notebook (none found so far).
 
 ## Decisions / clean-up before publishing
 
-- [ ] `figures/meshes_comparison.png` is written by **both** `make_mesh_ready.ipynb` (bathymetry, 5 panels) and
+- [x] `figures/meshes_comparison.png` is written by **both** `make_mesh_ready.ipynb` (bathymetry, 5 panels) and
       `compare_models.ipynb` (mesh lines from the dfsu). Choose one and remove the `savefig` from the other.
 - [ ] Delete the old files: `model/old/` (tracked in git), `output/old/`, `output_sample/Area_{200,900,3500}.dfsu`.
       `zip_repo.py` would otherwise include `model/old/` and the old samples in the Zenodo zip.
 - [ ] `.preprocessing/create_mesh.ipynb` is superseded and points to `./old_meshes/`, which no longer exists. Delete it,
       together with `.preprocessing/raw_meshes/Mesh_{200,900,3500}_wopenbound.mesh`?
-- [ ] `.preprocessing/original_bathy.xyz` and `.preprocessing/raw_meshes/original_bathy.xyz`: two copies, keep one.
-- [ ] Lowestoft output point has `x = 3.189, y = 1.75` (outside the domain; should be about 1.75 E, 52.47 N) in all
+- [x] `.preprocessing/original_bathy.xyz` and `.preprocessing/raw_meshes/original_bathy.xyz`: two copies, keep one.
+- [x] Lowestoft output point has `x = 3.189, y = 1.75` (outside the domain; should be about 1.75 E, 52.47 N) in all
       setups, including the original. There is no Lowestoft observation, so either fix the coordinates or remove the
-      point. Changing it mid-way makes the Points files differ between meshes, so decide before the remaining runs.
+      point. Changing it mid-way makes the Points files differ between meshes, so decide before the remaining runs. Decision made: Do nothing, ignore this
 - [ ] Run the `review-waterbench-case` skill as a final check.
