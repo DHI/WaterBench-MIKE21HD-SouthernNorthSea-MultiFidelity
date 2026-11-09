@@ -1,1 +1,1 @@
-This folder contains a sample of the output: `Area_<mesh>.dfsu` for the first days of the simulation for the three coarse meshes and the original mesh (`Area_original.dfsu`). The entire output can be found on Zenodo.
+This folder contains a sample of the output: `Area_<mesh>.dfsu` for the first days of the simulation for the four coarse meshes and the original mesh (`Area_original.dfsu`). The entire output can be found on Zenodo.
