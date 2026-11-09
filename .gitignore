@@ -172,3 +172,5 @@ output/**/Area_*.dfsu
 # MIKE run artefacts (results are moved to output/ after a run)
 model/*- Result Files/
 *._spi_
+
+old/
