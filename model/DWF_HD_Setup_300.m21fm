@@ -1,4 +1,4 @@
-// Created     : 2026-11-6 15:5:31
+// Created     : 2026-11-9 10:22:15
 // DLL         : C:\Program Files (x86)\DHI\MIKE Zero\2026\bin\x64\pfs2004.dll
 // Version     : 24.0.2.20020
 
@@ -12,11 +12,11 @@
       transect_end_point = 1.0, 0.0
       transect_npoints = 100
       number_of_meshes = 1
-      file_name = |..\input\Mesh200_with_bathy.mesh|
+      file_name = |..\input\Mesh300.mesh|
       type_of_reordering = 1
       number_of_domains = 16
       coordinate_type = 'LONG/LAT'
-      minimum_depth = 7.8031287
+      minimum_depth = 1.8866439
       datum_depth = 0.0
       vertical_mesh_type_overall = 1
       number_of_layers = 10
@@ -37,15 +37,15 @@
       [BOUNDARY_NAMES]
          Touched = 0
          MzSEPfsListItemCount = 2
-         [CODE_2]
-            Touched = 0
-            name = 'South'
-         EndSect  // CODE_2
-
          [CODE_3]
             Touched = 0
             name = 'North'
          EndSect  // CODE_3
+
+         [CODE_2]
+            Touched = 0
+            name = 'South'
+         EndSect  // CODE_2
 
       EndSect  // BOUNDARY_NAMES
 
@@ -936,59 +936,6 @@
             resistance_coefficient = 0.05
          EndSect  // CODE_1
 
-         [CODE_2]
-            identifier = ''
-            type = 12
-            type_interpolation_constrain = 0
-            type_secondary = 1
-            type_resistance = 0
-            resistance_coefficient = 0.05
-            type_of_vertical_profile = 1
-            format = 3
-            constant_values = 0.0, 0.0
-            file_name = |..\input\IJV_BC_South_downsampled.dfs1|
-            item_numbers = 2, 3
-            item_names = 'U velocity', 'V velocity'
-            type_of_soft_start = 2
-            soft_time_interval = 0.0
-            reference_values = 0.0, 0.0
-            type_of_time_interpolation = 1
-            type_of_space_interpolation = 1
-            [DATA_2]
-               format = 3
-               constant_value = 0.0
-               file_name = |..\input\IJV_BC_South_downsampled.dfs1|
-               item_number = 1
-               item_name = 'Surface elevation'
-               type_of_soft_start = 2
-               soft_time_interval = 0.0
-               reference_value = 0.0
-               type_of_time_interpolation = 1
-               type_of_space_interpolation = 1
-            EndSect  // DATA_2
-
-            [DATA_3]
-               format = 0
-               constant_value = 0.0
-               file_name = ||
-               item_number = 1
-               item_name = ''
-               type_of_soft_start = 2
-               soft_time_interval = 0.0
-               reference_value = 0.0
-               type_of_time_interpolation = 1
-               type_of_space_interpolation = 1
-            EndSect  // DATA_3
-
-            type_of_coriolis_correction = 0
-            type_of_wind_correction = 0
-            type_of_tilting = 1
-            type_of_tilting_point = 1
-            point_tilting = 1
-            type_of_pressure_correction = 0
-            type_of_radiation_stress_correction = 1
-         EndSect  // CODE_2
-
          [CODE_3]
             identifier = ''
             type = 12
@@ -1041,6 +988,59 @@
             type_of_pressure_correction = 0
             type_of_radiation_stress_correction = 1
          EndSect  // CODE_3
+
+         [CODE_2]
+            identifier = ''
+            type = 12
+            type_interpolation_constrain = 0
+            type_secondary = 1
+            type_resistance = 0
+            resistance_coefficient = 0.05
+            type_of_vertical_profile = 1
+            format = 3
+            constant_values = 0.0, 0.0
+            file_name = |..\input\IJV_BC_South_downsampled.dfs1|
+            item_numbers = 2, 3
+            item_names = 'U velocity', 'V velocity'
+            type_of_soft_start = 2
+            soft_time_interval = 0.0
+            reference_values = 0.0, 0.0
+            type_of_time_interpolation = 1
+            type_of_space_interpolation = 1
+            [DATA_2]
+               format = 3
+               constant_value = 0.0
+               file_name = |..\input\IJV_BC_South_downsampled.dfs1|
+               item_number = 1
+               item_name = 'Surface elevation'
+               type_of_soft_start = 2
+               soft_time_interval = 0.0
+               reference_value = 0.0
+               type_of_time_interpolation = 1
+               type_of_space_interpolation = 1
+            EndSect  // DATA_2
+
+            [DATA_3]
+               format = 0
+               constant_value = 0.0
+               file_name = ||
+               item_number = 1
+               item_name = ''
+               type_of_soft_start = 2
+               soft_time_interval = 0.0
+               reference_value = 0.0
+               type_of_time_interpolation = 1
+               type_of_space_interpolation = 1
+            EndSect  // DATA_3
+
+            type_of_coriolis_correction = 0
+            type_of_wind_correction = 0
+            type_of_tilting = 1
+            type_of_tilting_point = 1
+            point_tilting = 1
+            type_of_pressure_correction = 0
+            type_of_radiation_stress_correction = 1
+         EndSect  // CODE_2
 
       EndSect  // BOUNDARY_CONDITIONS
 
@@ -1350,59 +1350,6 @@
 
             EndSect  // CODE_1
 
-            [CODE_2]
-               [TEMPERATURE]
-                  identifier = 'Temperature'
-                  type = 2
-                  type_interpolation_constrain = 0
-                  type_secondary = 1
-                  type_of_vertical_profile = 1
-                  format = 0
-                  constant_value = 10.0
-                  file_name = ||
-                  item_number = 1
-                  item_name = ''
-                  type_of_soft_start = 2
-                  soft_time_interval = 0.0
-                  reference_value = 0.0
-                  type_of_time_interpolation = 1
-                  type_of_space_interpolation = 1
-                  type_of_coriolis_correction = 0
-                  type_of_wind_correction = 0
-                  type_of_tilting = 1
-                  type_of_tilting_point = 1
-                  point_tilting = 1
-                  type_of_pressure_correction = 1
-                  type_of_radiation_stress_correction = 1
-               EndSect  // TEMPERATURE
-
-               [SALINITY]
-                  identifier = 'Salinity'
-                  type = 2
-                  type_interpolation_constrain = 0
-                  type_secondary = 1
-                  type_of_vertical_profile = 1
-                  format = 0
-                  constant_value = 32.0
-                  file_name = ||
-                  item_number = 1
-                  item_name = ''
-                  type_of_soft_start = 2
-                  soft_time_interval = 0.0
-                  reference_value = 0.0
-                  type_of_time_interpolation = 1
-                  type_of_space_interpolation = 1
-                  type_of_coriolis_correction = 0
-                  type_of_wind_correction = 0
-                  type_of_tilting = 1
-                  type_of_tilting_point = 1
-                  point_tilting = 1
-                  type_of_pressure_correction = 1
-                  type_of_radiation_stress_correction = 1
-               EndSect  // SALINITY
-
-            EndSect  // CODE_2
-
             [CODE_3]
                [TEMPERATURE]
                   identifier = 'Temperature'
@@ -1455,6 +1402,59 @@
                EndSect  // SALINITY
 
             EndSect  // CODE_3
+
+            [CODE_2]
+               [TEMPERATURE]
+                  identifier = 'Temperature'
+                  type = 2
+                  type_interpolation_constrain = 0
+                  type_secondary = 1
+                  type_of_vertical_profile = 1
+                  format = 0
+                  constant_value = 10.0
+                  file_name = ||
+                  item_number = 1
+                  item_name = ''
+                  type_of_soft_start = 2
+                  soft_time_interval = 0.0
+                  reference_value = 0.0
+                  type_of_time_interpolation = 1
+                  type_of_space_interpolation = 1
+                  type_of_coriolis_correction = 0
+                  type_of_wind_correction = 0
+                  type_of_tilting = 1
+                  type_of_tilting_point = 1
+                  point_tilting = 1
+                  type_of_pressure_correction = 1
+                  type_of_radiation_stress_correction = 1
+               EndSect  // TEMPERATURE
+
+               [SALINITY]
+                  identifier = 'Salinity'
+                  type = 2
+                  type_interpolation_constrain = 0
+                  type_secondary = 1
+                  type_of_vertical_profile = 1
+                  format = 0
+                  constant_value = 32.0
+                  file_name = ||
+                  item_number = 1
+                  item_name = ''
+                  type_of_soft_start = 2
+                  soft_time_interval = 0.0
+                  reference_value = 0.0
+                  type_of_time_interpolation = 1
+                  type_of_space_interpolation = 1
+                  type_of_coriolis_correction = 0
+                  type_of_wind_correction = 0
+                  type_of_tilting = 1
+                  type_of_tilting_point = 1
+                  point_tilting = 1
+                  type_of_pressure_correction = 1
+                  type_of_radiation_stress_correction = 1
+               EndSect  // SALINITY
+
+            EndSect  // CODE_2
 
          EndSect  // BOUNDARY_CONDITIONS
 
@@ -1576,84 +1576,6 @@
 
             EndSect  // CODE_1
 
-            [CODE_2]
-               [KINETIC_ENERGY]
-                  identifier = 'Turbulent kinetic energy'
-                  type = 2
-                  type_interpolation_constrain = 0
-                  type_secondary = 1
-                  type_of_vertical_profile = 1
-                  format = 0
-                  constant_value = 1e-07
-                  file_name = ||
-                  item_number = 1
-                  item_name = ''
-                  type_of_soft_start = 2
-                  soft_time_interval = 0.0
-                  reference_value = 0.0
-                  type_of_time_interpolation = 1
-                  type_of_space_interpolation = 1
-                  type_of_coriolis_correction = 0
-                  type_of_wind_correction = 0
-                  type_of_tilting = 1
-                  type_of_tilting_point = 1
-                  point_tilting = 1
-                  type_of_pressure_correction = 1
-                  type_of_radiation_stress_correction = 1
-               EndSect  // KINETIC_ENERGY
-
-               [DISSIPATION_OF_KINETIC_ENERGY]
-                  identifier = 'Dissipation of turbulent kinetic energy'
-                  type = 2
-                  type_interpolation_constrain = 0
-                  type_secondary = 1
-                  type_of_vertical_profile = 1
-                  format = 0
-                  constant_value = 5e-10
-                  file_name = ||
-                  item_number = 1
-                  item_name = ''
-                  type_of_soft_start = 2
-                  soft_time_interval = 0.0
-                  reference_value = 0.0
-                  type_of_time_interpolation = 1
-                  type_of_space_interpolation = 1
-                  type_of_coriolis_correction = 0
-                  type_of_wind_correction = 0
-                  type_of_tilting = 1
-                  type_of_tilting_point = 1
-                  point_tilting = 1
-                  type_of_pressure_correction = 1
-                  type_of_radiation_stress_correction = 1
-               EndSect  // DISSIPATION_OF_KINETIC_ENERGY
-
-               [SPECIFIC_DISSIPATION_RATE]
-                  identifier = 'Specific dissipation rate'
-                  type = 2
-                  type_interpolation_constrain = 0
-                  type_secondary = 1
-                  type_of_vertical_profile = 1
-                  format = 0
-                  constant_value = 0.055
-                  file_name = ||
-                  item_number = 1
-                  item_name = ''
-                  type_of_soft_start = 2
-                  soft_time_interval = 0.0
-                  reference_value = 0.0
-                  type_of_time_interpolation = 1
-                  type_of_space_interpolation = 1
-                  type_of_coriolis_correction = 0
-                  type_of_wind_correction = 0
-                  type_of_tilting = 1
-                  type_of_tilting_point = 1
-                  point_tilting = 1
-                  type_of_pressure_correction = 1
-                  type_of_radiation_stress_correction = 1
-               EndSect  // SPECIFIC_DISSIPATION_RATE
-
-            EndSect  // CODE_2
-
             [CODE_3]
                [KINETIC_ENERGY]
                   identifier = 'Turbulent kinetic energy'
@@ -1732,6 +1654,84 @@
 
             EndSect  // CODE_3
 
+            [CODE_2]
+               [KINETIC_ENERGY]
+                  identifier = 'Turbulent kinetic energy'
+                  type = 2
+                  type_interpolation_constrain = 0
+                  type_secondary = 1
+                  type_of_vertical_profile = 1
+                  format = 0
+                  constant_value = 1e-07
+                  file_name = ||
+                  item_number = 1
+                  item_name = ''
+                  type_of_soft_start = 2
+                  soft_time_interval = 0.0
+                  reference_value = 0.0
+                  type_of_time_interpolation = 1
+                  type_of_space_interpolation = 1
+                  type_of_coriolis_correction = 0
+                  type_of_wind_correction = 0
+                  type_of_tilting = 1
+                  type_of_tilting_point = 1
+                  point_tilting = 1
+                  type_of_pressure_correction = 1
+                  type_of_radiation_stress_correction = 1
+               EndSect  // KINETIC_ENERGY
+
+               [DISSIPATION_OF_KINETIC_ENERGY]
+                  identifier = 'Dissipation of turbulent kinetic energy'
+                  type = 2
+                  type_interpolation_constrain = 0
+                  type_secondary = 1
+                  type_of_vertical_profile = 1
+                  format = 0
+                  constant_value = 5e-10
+                  file_name = ||
+                  item_number = 1
+                  item_name = ''
+                  type_of_soft_start = 2
+                  soft_time_interval = 0.0
+                  reference_value = 0.0
+                  type_of_time_interpolation = 1
+                  type_of_space_interpolation = 1
+                  type_of_coriolis_correction = 0
+                  type_of_wind_correction = 0
+                  type_of_tilting = 1
+                  type_of_tilting_point = 1
+                  point_tilting = 1
+                  type_of_pressure_correction = 1
+                  type_of_radiation_stress_correction = 1
+               EndSect  // DISSIPATION_OF_KINETIC_ENERGY
+
+               [SPECIFIC_DISSIPATION_RATE]
+                  identifier = 'Specific dissipation rate'
+                  type = 2
+                  type_interpolation_constrain = 0
+                  type_secondary = 1
+                  type_of_vertical_profile = 1
+                  format = 0
+                  constant_value = 0.055
+                  file_name = ||
+                  item_number = 1
+                  item_name = ''
+                  type_of_soft_start = 2
+                  soft_time_interval = 0.0
+                  reference_value = 0.0
+                  type_of_time_interpolation = 1
+                  type_of_space_interpolation = 1
+                  type_of_coriolis_correction = 0
+                  type_of_wind_correction = 0
+                  type_of_tilting = 1
+                  type_of_tilting_point = 1
+                  point_tilting = 1
+                  type_of_pressure_correction = 1
+                  type_of_radiation_stress_correction = 1
+               EndSect  // SPECIFIC_DISSIPATION_RATE
+
+            EndSect  // CODE_2
+
          EndSect  // BOUNDARY_CONDITIONS
 
       EndSect  // TURBULENCE_MODULE
@@ -1756,7 +1756,7 @@
             Touched = 1
             include = 1
             title = 'Area'
-            file_name = 'Area_200.dfsu'
+            file_name = 'Area_300.dfsu'
             type = 1
             format = 2
             type_line = 1
@@ -1958,7 +1958,7 @@
             Touched = 1
             include = 1
             title = 'Points'
-            file_name = 'Points_200.dfs0'
+            file_name = 'Points_300.dfs0'
             type = 1
             format = 0
             type_line = 1
@@ -2444,26 +2444,6 @@
          [CODE_1]
          EndSect  // CODE_1
 
-         [CODE_2]
-            Touched = 1
-            MzSEPfsListItemCount = 1
-            [COMPONENT_1]
-               Touched = 1
-               type = 2
-               format = 0
-               constant_value = 0.0
-               file_name = ||
-               item_number = 1
-               item_name = ''
-               type_of_soft_start = 2
-               soft_time_interval = 0.0
-               reference_value = 0.0
-               type_of_time_interpolation = 1
-               type_of_space_interpolation = 1
-            EndSect  // COMPONENT_1
-
-         EndSect  // CODE_2
-
          [CODE_3]
             Touched = 1
             MzSEPfsListItemCount = 1
@@ -2483,6 +2463,26 @@
             EndSect  // COMPONENT_1
 
          EndSect  // CODE_3
+
+         [CODE_2]
+            Touched = 1
+            MzSEPfsListItemCount = 1
+            [COMPONENT_1]
+               Touched = 1
+               type = 2
+               format = 0
+               constant_value = 0.0
+               file_name = ||
+               item_number = 1
+               item_name = ''
+               type_of_soft_start = 2
+               soft_time_interval = 0.0
+               reference_value = 0.0
+               type_of_time_interpolation = 1
+               type_of_space_interpolation = 1
+            EndSect  // COMPONENT_1
+
+         EndSect  // CODE_2
 
       EndSect  // BOUNDARY_CONDITIONS
 
@@ -2961,26 +2961,6 @@
          [CODE_1]
          EndSect  // CODE_1
 
-         [CODE_2]
-            Touched = 1
-            MzSEPfsListItemCount = 1
-            [SSC_FRACTION_1]
-               Touched = 1
-               type = 2
-               format = 0
-               constant_value = 0.0
-               file_name = ||
-               item_number = 1
-               item_name = ''
-               type_of_soft_start = 2
-               soft_time_interval = 0.0
-               reference_value = 0.0
-               type_of_time_interpolation = 1
-               type_of_space_interpolation = 1
-            EndSect  // SSC_FRACTION_1
-
-         EndSect  // CODE_2
-
          [CODE_3]
             Touched = 1
             MzSEPfsListItemCount = 1
@@ -3000,6 +2980,26 @@
             EndSect  // SSC_FRACTION_1
 
          EndSect  // CODE_3
+
+         [CODE_2]
+            Touched = 1
+            MzSEPfsListItemCount = 1
+            [SSC_FRACTION_1]
+               Touched = 1
+               type = 2
+               format = 0
+               constant_value = 0.0
+               file_name = ||
+               item_number = 1
+               item_name = ''
+               type_of_soft_start = 2
+               soft_time_interval = 0.0
+               reference_value = 0.0
+               type_of_time_interpolation = 1
+               type_of_space_interpolation = 1
+            EndSect  // SSC_FRACTION_1
+
+         EndSect  // CODE_2
 
       EndSect  // BOUNDARY_CONDITIONS
 
@@ -3024,15 +3024,15 @@
             [CODE_1]
             EndSect  // CODE_1
 
-            [CODE_2]
-               Touched = 1
-               type = 2
-            EndSect  // CODE_2
-
             [CODE_3]
                Touched = 1
                type = 2
             EndSect  // CODE_3
+
+            [CODE_2]
+               Touched = 1
+               type = 2
+            EndSect  // CODE_2
 
          EndSect  // BOUNDARY_CONDITIONS
 
@@ -3390,26 +3390,6 @@
          [CODE_1]
          EndSect  // CODE_1
 
-         [CODE_2]
-            Touched = 1
-            MzSEPfsListItemCount = 1
-            [SSC_FRACTION_1]
-               Touched = 1
-               type = 4
-               format = 0
-               constant_value = 0.0
-               file_name = ||
-               item_number = 1
-               item_name = ''
-               type_of_soft_start = 2
-               soft_time_interval = 0.0
-               reference_value = 0.0
-               type_of_time_interpolation = 1
-               type_of_space_interpolation = 1
-            EndSect  // SSC_FRACTION_1
-
-         EndSect  // CODE_2
-
          [CODE_3]
             Touched = 1
             MzSEPfsListItemCount = 1
@@ -3429,6 +3409,26 @@
             EndSect  // SSC_FRACTION_1
 
          EndSect  // CODE_3
+
+         [CODE_2]
+            Touched = 1
+            MzSEPfsListItemCount = 1
+            [SSC_FRACTION_1]
+               Touched = 1
+               type = 4
+               format = 0
+               constant_value = 0.0
+               file_name = ||
+               item_number = 1
+               item_name = ''
+               type_of_soft_start = 2
+               soft_time_interval = 0.0
+               reference_value = 0.0
+               type_of_time_interpolation = 1
+               type_of_space_interpolation = 1
+            EndSect  // SSC_FRACTION_1
+
+         EndSect  // CODE_2
 
       EndSect  // BOUNDARY_CONDITIONS
 
@@ -3474,15 +3474,15 @@
             [CODE_1]
             EndSect  // CODE_1
 
-            [CODE_2]
-               Touched = 1
-               type = 2
-            EndSect  // CODE_2
-
             [CODE_3]
                Touched = 1
                type = 2
             EndSect  // CODE_3
+
+            [CODE_2]
+               Touched = 1
+               type = 2
+            EndSect  // CODE_2
 
          EndSect  // BOUNDARY_CONDITIONS
 
@@ -3567,7 +3567,7 @@
                   type = 1
                   format = 0
                   constant_closure_depth = 5
-                  file_name = ||
+                  file_name = |closuredepth.dfs1|
                   item_number = 1
                EndSect  // CLOSURE_DEPTH
 
@@ -3668,26 +3668,6 @@
             [CODE_1]
             EndSect  // CODE_1
 
-            [CODE_2]
-               Touched = 1
-               MzSEPfsListItemCount = 1
-               [DEVIATION]
-                  Touched = 1
-                  type = 4
-                  format = 0
-                  constant_value = 0.0
-                  file_name = ||
-                  item_number = 1
-                  item_name = ''
-                  type_of_soft_start = 2
-                  soft_time_interval = 0.0
-                  reference_value = 0.0
-                  type_of_time_interpolation = 1
-                  type_of_space_interpolation = 1
-               EndSect  // DEVIATION
-
-            EndSect  // CODE_2
-
             [CODE_3]
                Touched = 1
                MzSEPfsListItemCount = 1
@@ -3707,6 +3687,26 @@
                EndSect  // DEVIATION
 
             EndSect  // CODE_3
+
+            [CODE_2]
+               Touched = 1
+               MzSEPfsListItemCount = 1
+               [DEVIATION]
+                  Touched = 1
+                  type = 4
+                  format = 0
+                  constant_value = 0.0
+                  file_name = ||
+                  item_number = 1
+                  item_name = ''
+                  type_of_soft_start = 2
+                  soft_time_interval = 0.0
+                  reference_value = 0.0
+                  type_of_time_interpolation = 1
+                  type_of_space_interpolation = 1
+               EndSect  // DEVIATION
+
+            EndSect  // CODE_2
 
          EndSect  // BOUNDARY_CONDITIONS
 
