@@ -9,12 +9,14 @@ path_output = "./output"
 
 # Files in path_output to include in the zip.
 files = [
-    "Area_3500.dfsu",
-    "Area_900.dfsu",
-    "Area_200.dfsu",
-    "Points_3500.dfs0",
-    "Points_900.dfs0",
-    "Points_200.dfs0",
+    "Area_3000.dfsu",
+    "Area_1100.dfsu",
+    "Area_500.dfsu",
+    "Area_300.dfsu",
+    "Points_3000.dfs0",
+    "Points_1100.dfs0",
+    "Points_500.dfs0",
+    "Points_300.dfs0",
     "README.md",
 ]
 
