@@ -1,4 +1,4 @@
-// Created    : 2026-11-03 13:38:11
+// Created    : 2026-11-09 10:46:17
 // Executable : C:\Program Files (x86)\DHI\MIKE Zero\2026\bin\x64\femenginehd.exe
 // Version    : 24.0.2.20020
 
@@ -29,11 +29,11 @@ Target: FemEngineHD
       number_of_dimensions : 2
       transect : 0
       number_of_meshes : 1
-      file_name : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea\multi-fidelity\Mesh3500_with_bathy.mesh
+      file_name : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity\input\Mesh1100.mesh
       check_mesh : 1 (default)
       datum_depth : 0
-      minimum_depth : 8.746433
-      thresshold_depth : 8.746433 (default)
+      minimum_depth : 3.097626
+      thresshold_depth : 3.097626 (default)
       number_of_domains : 16
       type_of_reordering : 1
 
@@ -48,25 +48,25 @@ Target: FemEngineHD
 
 
 ======================= Mesh information - 2D ========================
-  Number of elements         : 3540
-  Number of faces            : 5603
-  Number of nodes            : 2064
+  Number of elements         : 1105
+  Number of faces            : 1735
+  Number of nodes            : 631
   Number of sections         : 3
   Min x-coordinate (degree)  : -2.4591
   Max x-coordinate (degree)  : 8.837038
   Min y-coordinate (degree)  : 49.675121
-  Max y-coordinate (degree)  : 56
-  Min z-coordinate (m)       : -98.372955
-  Max z-coordinate (m)       : 8.746433
+  Max y-coordinate (degree)  : 56.001365
+  Min z-coordinate (m)       : -99.41929
+  Max z-coordinate (m)       : 3.097626
 ======================================================================
 
 
 ===================== Boundary information - 2D ======================
 
   number                code    number of points     number of faces
-       1                   1                 536                 534
-       2                   2                  15                  14
-       3                   3                  39                  38
+       1                   1                 124                 122
+       2                   2                   8                   7
+       3                   3                  27                  26
 ======================================================================
 
 
@@ -149,13 +149,13 @@ Target: FemEngineHD
         format : 3
         type_data : 2
         type_pressure : 1
-        file_name : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea\input\wind.dfs2
+        file_name : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity\input\wind.dfs2
         item_number_for_x_velocity : 1
         item_number_for_y_velocity : 2
         item_number_for_pressure : 3
 ------------------------- Data File Summary --------------------------
   Creator: mikeio
-  File   : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea\input\wind.dfs2
+  File   : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity\input\wind.dfs2
   Title  : 
 
   Start date  Start time  Sets   Interval  Unit
@@ -296,7 +296,7 @@ Target: FemEngineHD
           type_interpolation_constrain : 0
           type_of_data : 2 (default)
           format : 3
-          file_name : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea\input\IJV_BC_South_downsampled.dfs1
+          file_name : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity\input\IJV_BC_South_downsampled.dfs1
           item_numbers : 2 3 
           type_of_soft_start : 2
           soft_time_interval : 0
@@ -308,7 +308,7 @@ Target: FemEngineHD
 
         Section: DATA_2 ----------------------------------------------
             format : 3
-            file_name : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea\input\IJV_BC_South_downsampled.dfs1
+            file_name : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity\input\IJV_BC_South_downsampled.dfs1
             item_number : 1
             type_of_soft_start : 2
             soft_time_interval : 0
@@ -323,7 +323,7 @@ Target: FemEngineHD
           distance : 10000 (default)
 ------------------------- Data File Summary --------------------------
   Creator: mikeio
-  File   : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea\input\IJV_BC_South_downsampled.dfs1
+  File   : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity\input\IJV_BC_South_downsampled.dfs1
   Title  : 
 
   Start date  Start time  Sets   Interval  Unit
@@ -340,7 +340,7 @@ Target: FemEngineHD
 ----------------------------------------------------------------------
 ------------------------- Data File Summary --------------------------
   Creator: mikeio
-  File   : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea\input\IJV_BC_South_downsampled.dfs1
+  File   : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity\input\IJV_BC_South_downsampled.dfs1
   Title  : 
 
   Start date  Start time  Sets   Interval  Unit
@@ -362,7 +362,7 @@ Target: FemEngineHD
           type_interpolation_constrain : 0
           type_of_data : 2 (default)
           format : 3
-          file_name : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea\input\IJV_BC_North_downsampled.dfs1
+          file_name : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity\input\IJV_BC_North_downsampled.dfs1
           item_numbers : 2 3 
           type_of_soft_start : 2
           soft_time_interval : 0
@@ -374,7 +374,7 @@ Target: FemEngineHD
 
         Section: DATA_2 ----------------------------------------------
             format : 3
-            file_name : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea\input\IJV_BC_North_downsampled.dfs1
+            file_name : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity\input\IJV_BC_North_downsampled.dfs1
             item_number : 1
             type_of_soft_start : 2
             soft_time_interval : 0
@@ -389,7 +389,7 @@ Target: FemEngineHD
           distance : 10000 (default)
 ------------------------- Data File Summary --------------------------
   Creator: mikeio
-  File   : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea\input\IJV_BC_North_downsampled.dfs1
+  File   : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity\input\IJV_BC_North_downsampled.dfs1
   Title  : 
 
   Start date  Start time  Sets   Interval  Unit
@@ -406,7 +406,7 @@ Target: FemEngineHD
 ----------------------------------------------------------------------
 ------------------------- Data File Summary --------------------------
   Creator: mikeio
-  File   : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea\input\IJV_BC_North_downsampled.dfs1
+  File   : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity\input\IJV_BC_North_downsampled.dfs1
   Title  : 
 
   Start date  Start time  Sets   Interval  Unit
@@ -438,7 +438,7 @@ Target: FemEngineHD
 
       Section: OUTPUT_1 ----------------------------------------------
           include : 1
-          file_name : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea\multi-fidelity\DWF_HD_Setup_3500.m21fm - Result Files\Area.dfsu
+          file_name : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity\model\DWF_HD_Setup_1100.m21fm - Result Files\Area_1100.dfsu
           title : Area
           type : 1
           format : 2
@@ -507,7 +507,7 @@ Target: FemEngineHD
 
       Section: OUTPUT_2 ----------------------------------------------
           include : 1
-          file_name : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea\multi-fidelity\DWF_HD_Setup_3500.m21fm - Result Files\Points.dfs0
+          file_name : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity\model\DWF_HD_Setup_1100.m21fm - Result Files\Points_1100.dfs0
           title : Points
           type : 1
           format : 0
@@ -616,15 +616,15 @@ Target: FemEngineHD
 
   Element  Domain      x (degree)      y (degree)           z (m)
 
-     2118       1      3.13577900     53.38135200    -32.94688052
-     3074       1      3.71043800     52.88381400    -27.52255310
-     2839       1      5.36809778     54.19771957    -41.19118834
-     2834       1      4.71999979     54.84999466    -46.60384552
-     2193       1      3.21900010     53.21799850    -29.60552260
-      738       1      3.28000000     52.00000000    -31.82225349
-     2120       1      2.94380403     53.82324982    -38.38302983
-     2079       1      1.31666990     51.11669900     -8.10449246
-     2387       1      1.29999995     52.93330000     -3.32565628
+      786       1      3.13577900     53.38135200    -28.60525850
+      653       1      3.71043800     52.88381400    -29.56875190
+      695       1      5.36809778     54.19771957    -41.46151471
+      676       1      4.71999979     54.84999466    -43.70552012
+      557       1      3.21900010     53.21799850    -28.48793701
+      603       1      3.28000000     52.00000000    -32.30889483
+      803       1      2.94380403     53.82324982    -42.51972747
+       44       1      1.31666990     51.11669900    -12.01635693
+       49       1      1.29999995     52.93330000     -5.41462313
         0
 ======================================================================
 
@@ -641,7 +641,7 @@ Warning: Only 9 points inside domain
  
 ------------------------- Data File Summary --------------------------
   Creator: 
-  File   : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea\multi-fidelity\DWF_HD_Setup_3500.m21fm - Result Files\Area.dfsu
+  File   : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity\model\DWF_HD_Setup_1100.m21fm - Result Files\Area_1100.dfsu
   Title  : Area
 
   Start date  Start time  Sets   Interval  Unit
@@ -649,26 +649,26 @@ Warning: Only 9 points inside domain
 
   Static items:
   Item name            Item type               Minimum    Maximum Unit
-  Node id              Grid Codes                    1       2064 Integer
+  Node id              Grid Codes                    1        631 Integer
   X-coord              Latitude/longitude      -2.4591   8.837038 degree
-  Y-coord              Latitude/longitude    49.675121         56 degree
-  Z-coord              Item geometry 3-dime -98.372955   8.746433 meter
+  Y-coord              Latitude/longitude    49.675121  56.001365 degree
+  Z-coord              Item geometry 3-dime  -99.41929   3.097626 meter
   Code                 Grid Codes                    0          3 Integer
-  Element id           Grid Codes                    1       3540 Integer
+  Element id           Grid Codes                    1       1105 Integer
   Element type         Grid Codes                   21         21 Integer
   No of nodes          Grid Codes                    3          3 Integer
-  Connectivity         Grid Codes                    1       2064 Integer
+  Connectivity         Grid Codes                    1        631 Integer
 
   Dynamic items:
   Item name            Item type               Minimum    Maximum Unit
-  Surface elevation    Surface Elevation     -4.914636   5.099236 meter
-  U velocity           u-velocity component  -1.735416   1.921367 meter/sec
-  V velocity           v-velocity component  -2.042469   2.209256 meter/sec
+  Surface elevation    Surface Elevation       -4.8899   5.095198 meter
+  U velocity           u-velocity component  -1.547718   1.724499 meter/sec
+  V velocity           v-velocity component  -1.646621   2.023486 meter/sec
 ----------------------------------------------------------------------
  
 ------------------------- Data File Summary --------------------------
   Creator: 
-  File   : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea\multi-fidelity\DWF_HD_Setup_3500.m21fm - Result Files\Points.dfs0
+  File   : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity\model\DWF_HD_Setup_1100.m21fm - Result Files\Points_1100.dfs0
   Title  : Points
 
   Start date  Start time  Sets   Interval  Unit
@@ -676,33 +676,33 @@ Warning: Only 9 points inside domain
 
   Dynamic items:
   Item name            Item type               Minimum    Maximum Unit
-  NWA: Surface elevati Surface Elevation     -1.039873   2.042701 meter
-  IJVA: Surface elevat Surface Elevation     -0.885841   2.192296 meter
-  DDW1A: Surface eleva Surface Elevation     -1.072359   2.023509 meter
-  F3platform: Surface  Surface Elevation     -0.734827   1.639819 meter
-  K13a: Surface elevat Surface Elevation     -0.995343     2.0496 meter
-  Europlatform: Surfac Surface Elevation     -1.140606     2.5074 meter
-  J61: Surface elevati Surface Elevation     -1.114007    2.06525 meter
-  Dover: Surface eleva Surface Elevation     -3.155962   3.718629 meter
-  Cromer: Surface elev Surface Elevation     -2.379102   2.700517 meter
-  NWA: U velocity      u-velocity component  -0.348027   0.595079 meter/sec
-  IJVA: U velocity     u-velocity component  -0.317648   0.449874 meter/sec
-  DDW1A: U velocity    u-velocity component   -0.45834   0.682443 meter/sec
-  F3platform: U veloci u-velocity component  -0.428446   0.420502 meter/sec
-  K13a: U velocity     u-velocity component  -0.338675   0.573505 meter/sec
-  Europlatform: U velo u-velocity component  -0.418964   0.621189 meter/sec
-  J61: U velocity      u-velocity component  -0.372613   0.617382 meter/sec
-  Dover: U velocity    u-velocity component  -1.003957   1.480284 meter/sec
-  Cromer: U velocity   u-velocity component  -0.518059   0.749989 meter/sec
-  NWA: V velocity      v-velocity component  -0.633055   0.598657 meter/sec
-  IJVA: V velocity     v-velocity component  -0.578981    0.69643 meter/sec
-  DDW1A: V velocity    v-velocity component  -0.156094    0.30791 meter/sec
-  F3platform: V veloci v-velocity component  -0.235648   0.260505 meter/sec
-  K13a: V velocity     v-velocity component   -0.65898   0.637149 meter/sec
-  Europlatform: V velo v-velocity component  -0.609059   0.762726 meter/sec
-  J61: V velocity      v-velocity component  -0.573779   0.482751 meter/sec
-  Dover: V velocity    v-velocity component  -0.563706   0.716876 meter/sec
-  Cromer: V velocity   v-velocity component  -0.339315   0.266215 meter/sec
+  NWA: Surface elevati Surface Elevation     -1.125549   2.114255 meter
+  IJVA: Surface elevat Surface Elevation     -0.901154   2.220522 meter
+  DDW1A: Surface eleva Surface Elevation     -1.092129   2.115764 meter
+  F3platform: Surface  Surface Elevation     -0.796233    1.73095 meter
+  K13a: Surface elevat Surface Elevation     -1.044657   2.112224 meter
+  Europlatform: Surfac Surface Elevation     -1.163165   2.516799 meter
+  J61: Surface elevati Surface Elevation     -1.227972   2.179723 meter
+  Dover: Surface eleva Surface Elevation     -3.047836   3.714505 meter
+  Cromer: Surface elev Surface Elevation     -2.252346   2.652962 meter
+  NWA: U velocity      u-velocity component  -0.398334   0.672937 meter/sec
+  IJVA: U velocity     u-velocity component  -0.333682   0.454887 meter/sec
+  DDW1A: U velocity    u-velocity component  -0.460416   0.683105 meter/sec
+  F3platform: U veloci u-velocity component   -0.51268   0.467924 meter/sec
+  K13a: U velocity     u-velocity component  -0.381024   0.622964 meter/sec
+  Europlatform: U velo u-velocity component  -0.409663    0.64146 meter/sec
+  J61: U velocity      u-velocity component  -0.375609   0.629798 meter/sec
+  Dover: U velocity    u-velocity component  -0.785178   0.985542 meter/sec
+  Cromer: U velocity   u-velocity component   -0.59029   0.754197 meter/sec
+  NWA: V velocity      v-velocity component  -0.713749    0.68785 meter/sec
+  IJVA: V velocity     v-velocity component  -0.603775   0.716219 meter/sec
+  DDW1A: V velocity    v-velocity component  -0.160456    0.31767 meter/sec
+  F3platform: V veloci v-velocity component  -0.227338   0.279891 meter/sec
+  K13a: V velocity     v-velocity component    -0.7117   0.701873 meter/sec
+  Europlatform: V velo v-velocity component  -0.605147   0.736701 meter/sec
+  J61: V velocity      v-velocity component  -0.547743   0.493329 meter/sec
+  Dover: V velocity    v-velocity component  -0.894905   1.139508 meter/sec
+  Cromer: V velocity   v-velocity component  -0.492795   0.427274 meter/sec
 ----------------------------------------------------------------------
  
 ======================================================================
@@ -713,10 +713,10 @@ Warning: Only 9 points inside domain
   Shallow water equations
   -----------------------
  
-  Number of time steps        : 2349951
-  Minimum time step (s)       : 13.636364
-  Maximum time step (s)       : 27.272727
-  Average time step (s)       : 26.838177
+  Number of time steps        : 2102280
+  Minimum time step (s)       : 30
+  Maximum time step (s)       : 30
+  Average time step (s)       : 30
 ======================================================================
 
 
@@ -724,13 +724,13 @@ Warning: Only 9 points inside domain
   ------------------------------------------------------------------
   Task                                      CPU time    Elapsed time
   ------------------------------------------------------------------
-  Hydrodynamic Module                        7667.33         8072.07
-    Flow calculations                        7618.69         8040.63
-      Update forcings                         288.41          303.86
-      Solve Shallow Water eq.                5465.08         5763.22
-      Other calculation                      1865.20         1973.56
+  Hydrodynamic Module                        1420.58         1484.91
+    Flow calculations                        1400.30         1469.73
+      Update forcings                          63.22           69.57
+      Solve Shallow Water eq.                1010.47         1050.15
+      Other calculation                       326.61          350.01
   ------------------------------------------------------------------
-  Total                                      7667.33         8072.07
+  Total                                      1420.58         1484.91
   ------------------------------------------------------------------
 ======================================================================
 
@@ -739,18 +739,18 @@ Warning: Only 9 points inside domain
   ------------------------------------------------------------------
   Task                                      CPU time    Elapsed time
   ------------------------------------------------------------------
-  Pre-processing                                0.78            2.60
-  Calculation                                7668.45         8073.24
-  License check                                24.20           26.82
-  Post-processing                              64.08          107.99
+  Pre-processing                                0.66            3.16
+  Calculation                                1421.11         1485.61
+  License check                                14.36           15.15
+  Post-processing                              18.14           21.12
   ------------------------------------------------------------------
-  Total                                      7758.69         8211.44
+  Total                                      1454.88         1525.52
   ------------------------------------------------------------------
 ======================================================================
 
 
 ============================ Memory Usage ============================
-  Peak memory usage (MB)                                      154.76
+  Peak memory usage (MB)                                      153.07
 ======================================================================
 
 
