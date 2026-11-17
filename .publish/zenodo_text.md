@@ -16,7 +16,7 @@ Wind forcing and the high-fidelity model output are available from the parent da
 
 ## DOI
 
-xx.xxx/zenodo.xxxxxx
+10.5281/zenodo.24322194
 
 ## Contributors
 

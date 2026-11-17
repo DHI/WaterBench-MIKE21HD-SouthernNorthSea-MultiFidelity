@@ -10,10 +10,9 @@ The multi-fidelity case is cited as:
 
 > DHI. (2026). *Multi-fidelity Hydrodynamic model of the Southern North Sea: MIKE21 model
 > setup, outputs and observation data* (1.0) [Data set]. Zenodo.
-> https://doi.org/xx.xxx/zenodo.xxxxxx
+> https://doi.org/10.5281/zenodo.24322194
 
-
-## Technical overview
+## Case description
 
 The case uses the MIKE 21 Flow Model FM, a two-dimensional depth-averaged
 hydrodynamic model of the Southern North Sea. The domain covers the southern
@@ -28,7 +27,13 @@ research. See the parent repository for further technical details and context.
 This benchmark is intended for education and research, not operational
 forecasting or safety-critical decisions.
 
-## Fidelities
+> ⚠️ **Important Disclaimer**  
+> This model setup is a **highly simplified version** of a hindcast model developed by DHI. The mesh has been reduced from over **150,000** to approximately **8,000 elements**, and in the current dataset even coarser meshes. Input data is coarser in both time and space. As a result, model accuracy is lower.
+>  
+> This model is **not calibrated** for operational use. It is intended for **educational and research purposes only**, and the results **must not** be used for decision-making. The performance shown here does **not** reflect that of DHI’s high-resolution models.
+
+
+### Meshes
 
 The original data has a mesh of 8566 elements. The four coarser models have 3074, 1105, 506 and 286 elements, respectively. Each model is generating 2 years of data with output resolution of 30 minutes, equaling 34943 time steps. In all runs, the same solver settings are used. Note, that for the computation time, the original model was using subdomains, multiple threads and run on a GPU, whereas the coarse models were run on a laptop.
 
@@ -60,7 +65,7 @@ The figure below shows the different meshes, and the next figure shows a compari
     <tr><td>High fidelity</td><td>This repository (<a href="model/">model/</a>)</td></tr>
     <tr><td rowspan="2">Input</td><td>Boundary conditions</td><td>This repository (<a href="input/">input/</a>)</td></tr>
     <tr><td>Meteorological forcing</td><td><a href="https://doi.org/10.5281/zenodo.14929387">Zenodo – parent dataset</a></td></tr>
-    <tr><td rowspan="2">Output data</td><td>Low fidelity</td><td><a href="https://doi.org/xx.xxx/zenodo.xxxxxx">Zenodo – multi-fidelity dataset</a></td></tr>
+    <tr><td rowspan="2">Output data</td><td>Low fidelity</td><td><a href="https://doi.org/10.5281/zenodo.24322194">Zenodo – multi-fidelity dataset</a></td></tr>
     <tr><td>High fidelity</td><td><a href="https://doi.org/10.5281/zenodo.14929387">Zenodo – parent dataset</a></td></tr>
   </tbody>
 </table>
@@ -88,8 +93,6 @@ that each coarse element has the same mean depth over its area as the original b
 the water volume of each coarse mesh within 0.2% of the original. No depth cutoff is applied. See
 [`.preprocessing/make_mesh_ready.ipynb`](.preprocessing/make_mesh_ready.ipynb) for the method and
 diagnostic plots.
-
-
 
 
 

@@ -11,6 +11,6 @@ The high-fidelity (original mesh) output is not included here. It is available f
 
 The content of this folder is cited by:
 
-> DHI. (2026). *Multi-fidelity Hydrodynamic model of the Southern North Sea: MIKE21 model setup, outputs and observation data* (1.0) [Data set]. Zenodo. https://doi.org/xx.xxx/zenodo.xxxxxx
+> DHI. (2026). *Multi-fidelity Hydrodynamic model of the Southern North Sea: MIKE21 model setup, outputs and observation data* (1.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24322194
 
 Note: You can find more information in the README.md file in the other zip files in Zenodo. Consult those zip files for background information on the data.
