@@ -95,6 +95,14 @@ the water volume of each coarse mesh within 0.2% of the original. No depth cutof
 diagnostic plots.
 
 
+# Getting started
+
+To get started with this multi-fidelity test case, follow these steps:
+
+1. Download repository from Zenodo (`MIKE21HD-SouthernNorthSea-MultiFidelity-repo.zip`) OR clone [https://github.com/DHI/WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity](https://github.com/DHI/WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity).
+2. Download multi-fidelity output data from Zenodo (`MIKE21HD-SouthernNorthSea-MultiFidelity-output.zip`) and place it in the `/output` folder.
+3. Download high-fidelity output data (`MIKE21HD-SouthernNorthSea-output.zip`) from parent Zenodo publication [https://doi.org/10.5281/zenodo.14929387](https://doi.org/10.5281/zenodo.14929387) and place it in the `/output` folder.
+4. Download wind-forcing data ( `MIKE21HD-SouthernNorthSea-input.zip`) from parent Zenodo publication [https://doi.org/10.5281/zenodo.14929387](https://doi.org/10.5281/zenodo.14929387) and place it in the `/input` folder. 
 
 # Data sources
 
