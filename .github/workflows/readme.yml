@@ -44,13 +44,11 @@ jobs:
         run: |
           mv README.pdf .publish/README.pdf
 
-      - name: Commit PDF
+      - name: Upload PDF
         if: steps.check_placeholders.outputs.skip == 'false'
-        run: |
-          git config --global user.name "GitHub Actions"
-          git config --global user.email "actions@github.com"
-          git add .publish/README.pdf
-          git commit -m "Add rendered README.pdf"
-          git push
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: readme-pdf
+          path: .publish/README.pdf
+          if-no-files-found: error
+          retention-days: 30
