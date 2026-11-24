@@ -3567,7 +3567,7 @@
                   type = 1
                   format = 0
                   constant_closure_depth = 5
-                  file_name = |closuredepth.dfs1|
+                  file_name = ||
                   item_number = 1
                EndSect  // CLOSURE_DEPTH
 
