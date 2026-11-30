@@ -35,15 +35,15 @@ forecasting or safety-critical decisions.
 
 ### Meshes
 
-The original data has a mesh of 8566 elements. The four coarser models have 3074, 1105, 506 and 286 elements, respectively. Each model is generating 2 years of data with output resolution of 30 minutes, equaling 34943 time steps. In all runs, the same solver settings are used. Note, that for the computation time, the original model was using subdomains, multiple threads and run on a GPU, whereas the coarse models were run on a laptop.
+The original data has a mesh of 8566 elements. The four coarser models have 3074, 1105, 506 and 286 elements, respectively. Each model is generating 2 years of data with output resolution of 30 minutes, equaling 34943 time steps. In all runs, the same solver settings are used. Each model was run twice with MIKE FM HD version 25.0.3: once with the GPU engine and once with the CPU engine. The computation times are the total elapsed (wall-clock) times reported in the model log files, found in [model/](model/) for the GPU runs and [model/cpu_logs/](model/cpu_logs/) for the CPU runs.
 
-| Mesh | Mesh element size (km) | Output data size (GB) | Computation time (s) | Hardware used |
-|---|---|---|---|---|
-| Original (8566 elements) | 8.0 (1.9–12.7) | 3.61 | 2497 | NVIDIA A40 GPU, 6 MPI subdomains × 4 threads (MIKE 2024) |
-| Mesh3000 (3074 elements) | 13.3 (5.1–26.5) | 1.30 | 2618 | Laptop, Intel Core i7-1365U, 1 subdomain × 1 thread (MIKE 2026) |
-| Mesh1100 (1105 elements) | 22.2 (9.6–37.1) | 0.47 | 1526 | Laptop, Intel Core i7-1365U, 1 subdomain × 1 thread (MIKE 2026) |
-| Mesh500 (506 elements) | 32.9 (22.8–49.9) | 0.22 | 843 | Laptop, Intel Core i7-1365U, 1 subdomain × 1 thread (MIKE 2026) |
-| Mesh300 (286 elements) | 43.7 (25.9–57.5) | 0.13 | 317 | Laptop, Intel Core i7-1365U, 1 subdomain × 1 thread (MIKE 2026) |
+| Mesh name (elements) | Mesh element size (km) | Output data size (GB) | GPU comp. time (s) | GPU hardware | CPU comp. time (s) | CPU hardware |
+|---|---|---|---|---|---|---|
+| Original (8566) | 8.0 (1.9–12.7) | 3.61 | 1064 | NVIDIA L4 GPU, 1 subdomain × 2 threads | XX | AMD EPYC 7B13 (4 vCPUs, 15 GB RAM), 1 subdomain × 1 thread |
+| Mesh3000 (3074) | 13.3 (5.1–26.5) | 1.30 | 580 | NVIDIA L4 GPU, 1 subdomain × 2 threads | XX | AMD EPYC 7B13 (4 vCPUs, 15 GB RAM), 1 subdomain × 1 thread |
+| Mesh1100 (1105) | 22.2 (9.6–37.1) | 0.47 | 575 | NVIDIA L4 GPU, 1 subdomain × 2 threads | 777 | AMD EPYC 7B13 (4 vCPUs, 15 GB RAM), 1 subdomain × 2 threads |
+| Mesh500 (506) | 32.9 (22.8–49.9) | 0.22 | 567 | NVIDIA L4 GPU, 1 subdomain × 2 threads | 415 | AMD EPYC 7B13 (4 vCPUs, 15 GB RAM), 1 subdomain × 1 thread |
+| Mesh300 (286) | 43.7 (25.9–57.5) | 0.13 | 559 | NVIDIA L4 GPU, 1 subdomain × 2 threads | 251 | AMD EPYC 7B13 (4 vCPUs, 15 GB RAM), 1 subdomain × 1 thread |
 
 The figure below shows the different meshes, and the next figure shows a comparison of the model results from these meshes.
 
