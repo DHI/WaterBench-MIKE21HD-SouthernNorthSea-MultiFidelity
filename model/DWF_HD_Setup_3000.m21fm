@@ -3575,7 +3575,7 @@
                   type = 1
                   format = 0
                   constant_dune_height = 2
-                  file_name = 'duneheight.dfs1'
+                  file_name = ||
                   item_number = 1
                EndSect  // DUNE_HEIGHT
 
