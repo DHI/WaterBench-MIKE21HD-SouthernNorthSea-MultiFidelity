@@ -39,8 +39,8 @@ The original data has a mesh of 8566 elements. The four coarser models have 3074
 
 | Mesh name (elements) | Mesh element size (km) | Output data size (GB) | GPU comp. time (s) | GPU hardware | CPU comp. time (s) | CPU hardware |
 |---|---|---|---|---|---|---|
-| Original (8566) | 8.0 (1.9–12.7) | 3.61 | 1064 | NVIDIA L4 GPU, 1 subdomain × 2 threads | XX | AMD EPYC 7B13 (4 vCPUs, 15 GB RAM), 1 subdomain × 1 thread |
-| Mesh3000 (3074) | 13.3 (5.1–26.5) | 1.30 | 580 | NVIDIA L4 GPU, 1 subdomain × 2 threads | XX | AMD EPYC 7B13 (4 vCPUs, 15 GB RAM), 1 subdomain × 1 thread |
+| Original (8566) | 8.0 (1.9–12.7) | 3.61 | 1064 | NVIDIA L4 GPU, 1 subdomain × 2 threads | 10600 | AMD EPYC 7B13 (4 vCPUs, 15 GB RAM), 4 subdomains × 1 thread |
+| Mesh3000 (3074) | 13.3 (5.1–26.5) | 1.30 | 580 | NVIDIA L4 GPU, 1 subdomain × 2 threads | 1848 | AMD EPYC 7B13 (4 vCPUs, 15 GB RAM), 2 subdomains × 1 thread |
 | Mesh1100 (1105) | 22.2 (9.6–37.1) | 0.47 | 575 | NVIDIA L4 GPU, 1 subdomain × 2 threads | 777 | AMD EPYC 7B13 (4 vCPUs, 15 GB RAM), 1 subdomain × 2 threads |
 | Mesh500 (506) | 32.9 (22.8–49.9) | 0.22 | 567 | NVIDIA L4 GPU, 1 subdomain × 2 threads | 415 | AMD EPYC 7B13 (4 vCPUs, 15 GB RAM), 1 subdomain × 1 thread |
 | Mesh300 (286) | 43.7 (25.9–57.5) | 0.13 | 559 | NVIDIA L4 GPU, 1 subdomain × 2 threads | 251 | AMD EPYC 7B13 (4 vCPUs, 15 GB RAM), 1 subdomain × 1 thread |
