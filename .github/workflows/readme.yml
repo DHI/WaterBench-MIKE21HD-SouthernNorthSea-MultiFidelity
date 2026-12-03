@@ -5,8 +5,11 @@ on:
     branches:
       - main
     paths:
-      - README.md
-  workflow_dispatch:
+      - README.md  # Only trigger the workflow when README.md changes
+  workflow_dispatch:  # Allow manual trigger
+
+permissions:
+  contents: write  # Needed to push the rendered PDF back to the repository
 
 jobs:
   render-pdf:
@@ -16,39 +19,35 @@ jobs:
       - name: Checkout Repository
         uses: actions/checkout@v4
 
-      - name: Check for unfilled placeholders
-        id: check_placeholders
-        run: |
-          if grep -q "XX" README.md; then
-            echo "README.md still contains placeholder values (XXXX). Skipping render."
-            echo "skip=true" >> $GITHUB_OUTPUT
-          else
-            echo "skip=false" >> $GITHUB_OUTPUT
-          fi
-
       - name: Set up Quarto
-        if: steps.check_placeholders.outputs.skip == 'false'
         uses: quarto-dev/quarto-actions/setup@v2
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
           tinytex: true
 
+      - name: Remove DOI badge
+        # The shields.io badge is an SVG image, which LaTeX cannot include without
+        # an extra converter. Only the runner's copy of README.md is changed.
+        run: |
+          sed -i '/img\.shields\.io/d' README.md
+
       - name: Render README.md to PDF
-        if: steps.check_placeholders.outputs.skip == 'false'
         run: |
           quarto render README.md --to pdf --output README.pdf
 
       - name: Move PDF to .publish folder
-        if: steps.check_placeholders.outputs.skip == 'false'
         run: |
           mv README.pdf .publish/README.pdf
 
-      - name: Upload PDF
-        if: steps.check_placeholders.outputs.skip == 'false'
-        uses: actions/upload-artifact@v4
-        with:
-          name: readme-pdf
-          path: .publish/README.pdf
-          if-no-files-found: error
-          retention-days: 30
+      - name: Commit PDF
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .publish/README.pdf
+          if git diff --staged --quiet; then
+            echo "README.pdf is unchanged; nothing to commit."
+          else
+            git commit -m "Add rendered README.pdf"
+            git push
+          fi
