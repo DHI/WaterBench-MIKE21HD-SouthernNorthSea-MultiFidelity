@@ -21,7 +21,7 @@ boundary conditions, wind, and air pressure. Outputs include surface elevation
 and the two horizontal current-velocity components.
 
 The four coarse meshes in this repository have coarser resolutions than the
-high-fidelity parent model and are intended for comparative and multi-fidelity
+highest fidelity parent model and are intended for comparative and multi-fidelity
 research. See the parent repository for further technical details and context.
 
 This benchmark is intended for education and research, not operational
@@ -35,7 +35,7 @@ forecasting or safety-critical decisions.
 
 ### Meshes
 
-The original data has a mesh of 8566 elements. The four coarser models have 3074, 1105, 506 and 286 elements, respectively. Each model is generating 2 years of data with output resolution of 30 minutes, equaling 34943 time steps. In all runs, the same solver settings are used. Each model was run twice with MIKE FM HD version 25.0.3: once with the GPU engine and once with the CPU engine. The computation times are the total elapsed (wall-clock) times reported in the model log files, found in [model/](model/) for the GPU runs and [model/cpu_logs/](model/cpu_logs/) for the CPU runs.
+The original data has a mesh of 8566 elements. The four coarser models have 3074, 1105, 506 and 286 elements, respectively. Each model is generating 2 years of data with output resolution of 30 minutes, equaling 34943 time steps. In all runs, the same solver settings are used. Each model was run twice with MIKE FM HD version 25.0.3 (2027): once with the GPU engine and once with the CPU engine. The computation times are the total elapsed (wall-clock) times reported in the model log files, found in [model/](model/) for the GPU runs and [model/cpu_logs/](model/cpu_logs/) for the CPU runs.
 
 | Mesh name (elements) | Mesh element size (km) | Output data size (GB) | GPU comp. time (s) | GPU hardware | CPU comp. time (s) | CPU hardware |
 |---|---|---|---|---|---|---|
@@ -53,17 +53,18 @@ The figure below shows the different meshes, and the next figure shows a compari
 
 
 ## Data overview
+Some data from the parent repository is available here, while the large files are only available in the parent repository. Most multi-fidelity files are available in github as well as Zenodo, while the large files are only available in Zenodo. See the overview below.
 
 <table>
   <thead>
     <tr><th>Category</th><th>Specifics</th><th>Location</th></tr>
   </thead>
   <tbody>
-    <tr><td rowspan="2">Meshes</td><td>Low fidelity</td><td>This repository (<a href="input/">input/</a>)</td></tr>
-    <tr><td>High fidelity</td><td>This repository (<a href="input/">input/</a>)</td></tr>
-    <tr><td rowspan="2">Model setups and logs</td><td>Low fidelity</td><td>This repository (<a href="model/">model/</a>)</td></tr>
-    <tr><td>High fidelity</td><td>This repository (<a href="model/">model/</a>)</td></tr>
-    <tr><td rowspan="2">Input</td><td>Boundary conditions</td><td>This repository (<a href="input/">input/</a>)</td></tr>
+    <tr><td rowspan="2">Meshes</td><td>Low fidelity</td><td>Github repository (<a href="input/">input/</a>)</td></tr>
+    <tr><td>High fidelity</td><td>Github repository (<a href="input/">input/</a>)</td></tr>
+    <tr><td rowspan="2">Model setups and logs</td><td>Low fidelity</td><td>Github repository (<a href="model/">model/</a>)</td></tr>
+    <tr><td>High fidelity</td><td>Github repository (<a href="model/">model/</a>)</td></tr>
+    <tr><td rowspan="2">Input</td><td>Boundary conditions</td><td>Github repository (<a href="input/">input/</a>)</td></tr>
     <tr><td>Meteorological forcing</td><td><a href="https://doi.org/10.5281/zenodo.14929387">Zenodo – parent dataset</a></td></tr>
     <tr><td rowspan="2">Output data</td><td>Low fidelity</td><td><a href="https://doi.org/10.5281/zenodo.24322194">Zenodo – multi-fidelity dataset</a></td></tr>
     <tr><td>High fidelity</td><td><a href="https://doi.org/10.5281/zenodo.14929387">Zenodo – parent dataset</a></td></tr>
