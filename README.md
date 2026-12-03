@@ -65,9 +65,9 @@ Some data from the parent repository is available here, while the large files ar
     <tr><td rowspan="2">Model setups and logs</td><td>Low fidelity</td><td>Github repository (<a href="model/">model/</a>)</td></tr>
     <tr><td>High fidelity</td><td>Github repository (<a href="model/">model/</a>)</td></tr>
     <tr><td rowspan="2">Input</td><td>Boundary conditions</td><td>Github repository (<a href="input/">input/</a>)</td></tr>
-    <tr><td>Meteorological forcing</td><td><a href="https://doi.org/10.5281/zenodo.14929387">Zenodo – parent dataset</a></td></tr>
+    <tr><td>Meteorological forcing</td><td><a href="https://doi.org/10.5281/zenodo.24684155">Zenodo – parent dataset</a></td></tr>
     <tr><td rowspan="2">Output data</td><td>Low fidelity</td><td><a href="https://doi.org/10.5281/zenodo.24322194">Zenodo – multi-fidelity dataset</a></td></tr>
-    <tr><td>High fidelity</td><td><a href="https://doi.org/10.5281/zenodo.14929387">Zenodo – parent dataset</a></td></tr>
+    <tr><td>High fidelity</td><td><a href="https://doi.org/10.5281/zenodo.24684155">Zenodo – parent dataset</a></td></tr>
   </tbody>
 </table>
 
@@ -75,13 +75,13 @@ Some data from the parent repository is available here, while the large files ar
 
 High-fidelity output data from the parent model is not included in this
 repository. Download it from the parent dataset on
-[Zenodo](https://doi.org/10.5281/zenodo.14929387).
+[Zenodo](https://doi.org/10.5281/zenodo.24684155).
 
 The parent dataset can be cited as:
 
-> DHI. (2024). *Hydrodynamic model of the Southern North Sea: MIKE21 model
-> setup, outputs and observation data* (1.0) [Data set]. Zenodo.
-> https://doi.org/10.5281/zenodo.14929387
+> DHI. (2026). Hydrodynamic model of the Southern North Sea: 
+> MIKE21 model setup, outputs and observation data (Version v2) [Dataset]. Zenodo.
+> https://doi.org/10.5281/zenodo.24684155
 
 See the [LICENSE](LICENSE) file for usage conditions.
 
@@ -102,8 +102,8 @@ To get started with this multi-fidelity test case, follow these steps:
 
 1. Download repository from Zenodo (`MIKE21HD-SouthernNorthSea-MultiFidelity-repo.zip`) OR clone [https://github.com/DHI/WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity](https://github.com/DHI/WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity).
 2. Download multi-fidelity output data from Zenodo (`MIKE21HD-SouthernNorthSea-MultiFidelity-output.zip`) and place it in the `/output` folder.
-3. Download high-fidelity output data (`MIKE21HD-SouthernNorthSea-output.zip`) from parent Zenodo publication [https://doi.org/10.5281/zenodo.14929387](https://doi.org/10.5281/zenodo.14929387) and place it in the `/output` folder.
-4. Download wind-forcing data ( `MIKE21HD-SouthernNorthSea-input.zip`) from parent Zenodo publication [https://doi.org/10.5281/zenodo.14929387](https://doi.org/10.5281/zenodo.14929387) and place it in the `/input` folder. 
+3. Download high-fidelity output data (`MIKE21HD-SouthernNorthSea-output.zip`) from parent Zenodo publication [https://doi.org/10.5281/zenodo.24684155](https://doi.org/10.5281/zenodo.24684155) and place it in the `/output` folder.
+4. Download wind-forcing data ( `MIKE21HD-SouthernNorthSea-input.zip`) from parent Zenodo publication [https://doi.org/10.5281/zenodo.24684155](https://doi.org/10.5281/zenodo.24684155) and place it in the `/input` folder. 
 
 # Data sources
 
