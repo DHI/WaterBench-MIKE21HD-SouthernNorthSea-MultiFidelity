@@ -25,10 +25,18 @@ files = [
 zip_fn = f".publish/{case_name}-output.zip"
 
 
+# Files from the repository root to include in the zip.
+root_files = [
+    "LICENSE",
+]
+
+
 def zip_repo():
     with zipfile.ZipFile(zip_fn, "w") as z:
         for fn in files:
             z.write(f"{path_output}/{fn}", arcname=fn)
+        for fn in root_files:
+            z.write(fn, arcname=fn)
     print(f"Zip file created: {zip_fn}")
 
 

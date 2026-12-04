@@ -11,8 +11,9 @@ case_name = "MIKE21HD-SouthernNorthSea-MultiFidelity"
 # before uploading to github the .zip file should be removed. It will only be uploaded to Zenodo.
 zip_fn = f".publish/{case_name}-repo.zip"
 
-# Root-level meta-docs that are not part of the published case data.
-EXCLUDED_FILES = {"STRUCTURE.md", "TODO_new_meshes.md"}
+# Files that are not part of the published case data (paths relative to the repo root, with "/").
+# input/wind.dfs2 is the wind forcing from the parent dataset; it is published there, not here.
+EXCLUDED_FILES = {"STRUCTURE.md", "TODO_new_meshes.md", "input/wind.dfs2"}
 
 
 def zip_repo():
@@ -22,7 +23,7 @@ def zip_repo():
                 not any([fn.startswith(x) for x in [".", "__", "output" + os.sep]])
                 and "__" not in fn
                 and os.path.isfile(fn)  # files only (keeps extension-less files such as LICENSE)
-                and fn not in EXCLUDED_FILES
+                and fn.replace(os.sep, "/") not in EXCLUDED_FILES
             ):
                 z.write(fn)
             else:
