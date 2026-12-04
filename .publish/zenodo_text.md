@@ -24,7 +24,7 @@ Wind forcing and the high-fidelity model output are available from the parent da
 
 ## Publication date
 
-YYYY-MM-DD
+2026-12-04
 
 ## Funding
 
