@@ -93,9 +93,7 @@ as the high-fidelity model.
 
 The bathymetry of the coarse meshes is derived from the original mesh. The node depths are fitted so
 that each coarse element has the same mean depth over its area as the original bathymetry, which keeps
-the water volume of each coarse mesh within 0.2% of the original. No depth cutoff is applied. See
-[`.preprocessing/make_mesh_ready.ipynb`](.preprocessing/make_mesh_ready.ipynb) for the method and
-diagnostic plots.
+the water volume of each coarse mesh within 0.2% of the original. No depth cutoff is applied.
 
 
 # Getting started
