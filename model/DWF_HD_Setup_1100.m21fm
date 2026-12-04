@@ -1,4 +1,4 @@
-// Created     : 2026-11-9 10:46:16
+// Created     : 2026-11-24 14:42:50
 // DLL         : C:\Program Files (x86)\DHI\MIKE Zero\2026\bin\x64\pfs2004.dll
 // Version     : 24.0.2.20020
 
@@ -3567,7 +3567,7 @@
                   type = 1
                   format = 0
                   constant_closure_depth = 5
-                  file_name = |closuredepth.dfs1|
+                  file_name = ||
                   item_number = 1
                EndSect  // CLOSURE_DEPTH
 
@@ -3575,7 +3575,7 @@
                   type = 1
                   format = 0
                   constant_dune_height = 2
-                  file_name = 'duneheight.dfs1'
+                  file_name = ||
                   item_number = 1
                EndSect  // DUNE_HEIGHT
 

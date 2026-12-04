@@ -1,0 +1,1 @@
+This folder contains the logfiles from the CPU runs used for the benchmarking of computation time shown in the root README.md. The output data from these runs are not saved.

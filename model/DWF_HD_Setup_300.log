@@ -1,19 +1,33 @@
-// Created    : 2026-11-09 10:22:16
-// Executable : C:\Program Files (x86)\DHI\MIKE Zero\2026\bin\x64\femenginehd.exe
-// Version    : 24.0.2.20020
+// Created    : 2026-11-30 12:42:32
+// Executable : /teamspace/studios/this_studio/MIKE/bin/FemEngineHDGPU
+// Version    : 25.0.3.15317
 
 
 ======================= Computing Environment ========================
-  Local machine name              : FRTP-PC1
+  Local machine name              : job-01m8p79ghrfyysc7n49bs4r7py
   Number of subdomains            : 1
   Local subdomain id              : -1
-  Specified threads per subdomain : 1
+  Specified threads per subdomain : 2
 ======================================================================
 
 
 ======================================================================
 Target: FemEngineHD
 
+
+
+==================== CUDA GPU Device Information =====================
+  Number of GPU devices   : 1
+ 
+  GPU device number       : 1
+  GPU device name         : NVIDIA L4
+  CUDA Compute Capability : 8.9
+ 
+  Selected device number  : 1
+ 
+    number_of_threadsPerBlock : 128 (default)
+======================================================================
+    GPU_timing : 2 (default)
 
 
   Section: SYSTEM ----------------------------------------------------
@@ -27,9 +41,10 @@ Target: FemEngineHD
 
   Section: DOMAIN ----------------------------------------------------
       number_of_dimensions : 2
+      submesh : 0 (default)
       transect : 0
       number_of_meshes : 1
-      file_name : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity\input\Mesh300.mesh
+      file_name : /teamspace/studios/this_studio/WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity/input/Mesh300.mesh
       check_mesh : 1 (default)
       datum_depth : 0
       minimum_depth : 1.886644
@@ -149,13 +164,13 @@ Target: FemEngineHD
         format : 3
         type_data : 2
         type_pressure : 1
-        file_name : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity\input\wind.dfs2
+        file_name : /teamspace/studios/this_studio/WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity/input/wind.dfs2
         item_number_for_x_velocity : 1
         item_number_for_y_velocity : 2
         item_number_for_pressure : 3
 ------------------------- Data File Summary --------------------------
   Creator: mikeio
-  File   : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity\input\wind.dfs2
+  File   : /teamspace/studios/this_studio/WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity/input/wind.dfs2
   Title  : 
 
   Start date  Start time  Sets   Interval  Unit
@@ -186,6 +201,9 @@ Target: FemEngineHD
 
     Section: ICE -----------------------------------------------------
         type : 0
+
+
+    Section: FLOATING_BODIES -----------------------------------------
 
 
     Section: TIDAL_POTENTIAL -----------------------------------------
@@ -232,15 +250,18 @@ Target: FemEngineHD
         CFL_critical_HD : 0.8
         dt_min_HD : 0.01
         dt_max_HD : 30
+        output_time_HD : 0 (default)
         time_stepping_AD : 1 (default)
         CFL_critical_AD : 0.8
         dt_min_AD : 0.01
         dt_max_AD : 30
         CFL_critical_substeps_AD : 0.8 (default)
+        output_time_AD : 0 (default)
         include_dt_structure_limit : True (default)
         dt_structure_factor : 1 (default)
         error_level : 0
         maximum_number_of_errors : 200
+        dynamic_list : 0 (default)
 
 
     Section: STRUCTURE_MODULE ----------------------------------------
@@ -296,7 +317,7 @@ Target: FemEngineHD
           type_interpolation_constrain : 0
           type_of_data : 2 (default)
           format : 3
-          file_name : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity\input\IJV_BC_South_downsampled.dfs1
+          file_name : /teamspace/studios/this_studio/WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity/input/IJV_BC_South_downsampled.dfs1
           item_numbers : 2 3 
           type_of_soft_start : 2
           soft_time_interval : 0
@@ -308,7 +329,7 @@ Target: FemEngineHD
 
         Section: DATA_2 ----------------------------------------------
             format : 3
-            file_name : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity\input\IJV_BC_South_downsampled.dfs1
+            file_name : /teamspace/studios/this_studio/WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity/input/IJV_BC_South_downsampled.dfs1
             item_number : 1
             type_of_soft_start : 2
             soft_time_interval : 0
@@ -323,7 +344,7 @@ Target: FemEngineHD
           distance : 10000 (default)
 ------------------------- Data File Summary --------------------------
   Creator: mikeio
-  File   : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity\input\IJV_BC_South_downsampled.dfs1
+  File   : /teamspace/studios/this_studio/WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity/input/IJV_BC_South_downsampled.dfs1
   Title  : 
 
   Start date  Start time  Sets   Interval  Unit
@@ -340,7 +361,7 @@ Target: FemEngineHD
 ----------------------------------------------------------------------
 ------------------------- Data File Summary --------------------------
   Creator: mikeio
-  File   : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity\input\IJV_BC_South_downsampled.dfs1
+  File   : /teamspace/studios/this_studio/WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity/input/IJV_BC_South_downsampled.dfs1
   Title  : 
 
   Start date  Start time  Sets   Interval  Unit
@@ -362,7 +383,7 @@ Target: FemEngineHD
           type_interpolation_constrain : 0
           type_of_data : 2 (default)
           format : 3
-          file_name : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity\input\IJV_BC_North_downsampled.dfs1
+          file_name : /teamspace/studios/this_studio/WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity/input/IJV_BC_North_downsampled.dfs1
           item_numbers : 2 3 
           type_of_soft_start : 2
           soft_time_interval : 0
@@ -374,7 +395,7 @@ Target: FemEngineHD
 
         Section: DATA_2 ----------------------------------------------
             format : 3
-            file_name : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity\input\IJV_BC_North_downsampled.dfs1
+            file_name : /teamspace/studios/this_studio/WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity/input/IJV_BC_North_downsampled.dfs1
             item_number : 1
             type_of_soft_start : 2
             soft_time_interval : 0
@@ -389,7 +410,7 @@ Target: FemEngineHD
           distance : 10000 (default)
 ------------------------- Data File Summary --------------------------
   Creator: mikeio
-  File   : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity\input\IJV_BC_North_downsampled.dfs1
+  File   : /teamspace/studios/this_studio/WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity/input/IJV_BC_North_downsampled.dfs1
   Title  : 
 
   Start date  Start time  Sets   Interval  Unit
@@ -400,13 +421,13 @@ Target: FemEngineHD
 
   Dynamic items:
   Item name            Item type               Minimum    Maximum Unit
-  Surface elevation    Surface Elevation       -2.7117   3.423463 meter
+  Surface elevation    Surface Elevation       -2.7117   2.873296 meter
   U velocity           u-velocity component   -0.43107    0.59643 meter/sec
-  V velocity           v-velocity component  -0.666853   0.634181 meter/sec
+  V velocity           v-velocity component  -0.586021   0.628186 meter/sec
 ----------------------------------------------------------------------
 ------------------------- Data File Summary --------------------------
   Creator: mikeio
-  File   : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity\input\IJV_BC_North_downsampled.dfs1
+  File   : /teamspace/studios/this_studio/WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity/input/IJV_BC_North_downsampled.dfs1
   Title  : 
 
   Start date  Start time  Sets   Interval  Unit
@@ -417,9 +438,9 @@ Target: FemEngineHD
 
   Dynamic items:
   Item name            Item type               Minimum    Maximum Unit
-  Surface elevation    Surface Elevation       -2.7117   3.423463 meter
+  Surface elevation    Surface Elevation       -2.7117   2.873296 meter
   U velocity           u-velocity component   -0.43107    0.59643 meter/sec
-  V velocity           v-velocity component  -0.666853   0.634181 meter/sec
+  V velocity           v-velocity component  -0.586021   0.628186 meter/sec
 ----------------------------------------------------------------------
 
 
@@ -438,7 +459,7 @@ Target: FemEngineHD
 
       Section: OUTPUT_1 ----------------------------------------------
           include : 1
-          file_name : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity\model\DWF_HD_Setup_300.m21fm - Result Files\Area_300.dfsu
+          file_name : /teamspace/studios/this_studio/WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity/model/DWF_HD_Setup_300.m21fm - Result Files/Area_300.dfsu
           title : Area
           type : 1
           format : 2
@@ -507,7 +528,7 @@ Target: FemEngineHD
 
       Section: OUTPUT_2 ----------------------------------------------
           include : 1
-          file_name : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity\model\DWF_HD_Setup_300.m21fm - Result Files\Points_300.dfs0
+          file_name : /teamspace/studios/this_studio/WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity/model/DWF_HD_Setup_300.m21fm - Result Files/Points_300.dfs0
           title : Points
           type : 1
           format : 0
@@ -641,7 +662,7 @@ Warning: Only 8 points inside domain
  
 ------------------------- Data File Summary --------------------------
   Creator: 
-  File   : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity\model\DWF_HD_Setup_300.m21fm - Result Files\Area_300.dfsu
+  File   : /teamspace/studios/this_studio/WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity/model/DWF_HD_Setup_300.m21fm - Result Files/Area_300.dfsu
   Title  : Area
 
   Start date  Start time  Sets   Interval  Unit
@@ -668,7 +689,7 @@ Warning: Only 8 points inside domain
  
 ------------------------- Data File Summary --------------------------
   Creator: 
-  File   : C:\Users\frtp\Source\WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity\model\DWF_HD_Setup_300.m21fm - Result Files\Points_300.dfs0
+  File   : /teamspace/studios/this_studio/WaterBench-MIKE21HD-SouthernNorthSea-MultiFidelity/model/DWF_HD_Setup_300.m21fm - Result Files/Points_300.dfs0
   Title  : Points
 
   Start date  Start time  Sets   Interval  Unit
@@ -692,14 +713,14 @@ Warning: Only 8 points inside domain
   Europlatform: U velo u-velocity component  -0.347601   0.563916 meter/sec
   J61: U velocity      u-velocity component  -0.342611   0.583216 meter/sec
   Cromer: U velocity   u-velocity component  -0.541905   0.711444 meter/sec
-  NWA: V velocity      v-velocity component  -0.657551   0.614732 meter/sec
+  NWA: V velocity      v-velocity component  -0.657551   0.535745 meter/sec
   IJVA: V velocity     v-velocity component  -0.557112   0.643305 meter/sec
   DDW1A: V velocity    v-velocity component   -0.17183   0.257381 meter/sec
   F3platform: V veloci v-velocity component  -0.243609   0.261823 meter/sec
-  K13a: V velocity     v-velocity component  -0.645506   0.620574 meter/sec
+  K13a: V velocity     v-velocity component  -0.645506   0.557517 meter/sec
   Europlatform: V velo v-velocity component  -0.508691   0.595353 meter/sec
-  J61: V velocity      v-velocity component   -0.52948   0.462458 meter/sec
-  Cromer: V velocity   v-velocity component  -0.554722   0.532259 meter/sec
+  J61: V velocity      v-velocity component   -0.52948   0.407835 meter/sec
+  Cromer: V velocity   v-velocity component  -0.554722   0.494103 meter/sec
 ----------------------------------------------------------------------
  
 ======================================================================
@@ -719,41 +740,71 @@ Warning: Only 8 points inside domain
 
 ========================= Simulation Timings =========================
   ------------------------------------------------------------------
-  Task                                      CPU time    Elapsed time
+  Task                                              Elapsed time (s)
   ------------------------------------------------------------------
-  Hydrodynamic Module                         290.98          300.44
-    Flow calculations                         279.84          291.65
-      Update forcings                          19.42           20.94
-      Solve Shallow Water eq.                 188.02          193.68
-      Other calculation                        72.41           77.03
+  Hydrodynamic Module                                     548.11
+    Flow calculations                                     547.12
+      Update forcings                                      43.39
+      Solve Shallow Water eq.                             276.60
+      Other calculation                                   227.13
   ------------------------------------------------------------------
-  Total                                       290.98          300.44
+  Total                                                   548.11
+  ------------------------------------------------------------------
+======================================================================
+
+
+============================ GPU Timings =============================
+  ------------------------------------------------------------------
+  Task                                              Elapsed time (s)
+  ------------------------------------------------------------------
+  Hydrodynamic Module                                     509.56
+    Flow calculations                                     509.56
+      Calculate time step                                  70.60
+      Calculate forcing/property                          126.66
+      Calculate gradients                                   0.00
+      Calculate flux                                       67.51
+      Calculate new solution                              105.00
+      Correct flood and dry                                 0.00
+      Calculate (additional)                              102.59
+      Check flood and dry                                  18.81
+      Additional calculations                              18.39
+
+  Data Exchange                                            17.28
+    Copy data to GPU                                       15.69
+    Extract data from GPU                                   1.58
+    Extract/insert halo data                                0.00
+    Exchange halo data                                      0.00
+  ------------------------------------------------------------------
+  Total                                                   526.83
   ------------------------------------------------------------------
 ======================================================================
 
 
 ========================== Overall Timings ===========================
   ------------------------------------------------------------------
-  Task                                      CPU time    Elapsed time
+  Task                              CPU time (s)    Elapsed time (s)
   ------------------------------------------------------------------
-  Pre-processing                                0.66            2.71
-  Calculation                                 291.33          300.81
-  License check                                 6.89            7.51
-  Post-processing                               4.72            6.09
+  Pre-processing                        0.45                1.55
+  Calculation                        1098.05              548.58
+  License check                         5.76                2.35
+  Post-processing                       9.22                5.06
   ------------------------------------------------------------------
-  Total                                       303.89          317.41
+  Total                              1116.14              559.36
   ------------------------------------------------------------------
 ======================================================================
 
 
 ============================ Memory Usage ============================
-  Peak memory usage (MB)                                      153.81
+  Peak memory usage CPU (MB)                             8217.07
+  Peak memory usage GPU (MB)                                0.19
 ======================================================================
 
 
 ========================== Parallelization ===========================
-  Number of threads per subdomain : 1
-  Number of subdomains            : 1
+  Number of CPU threads per subdomain : 2
+  Number of subdomains                : 1
+  Number of utilized GPUs             : 1
+  Double precision GPU calculations
 ======================================================================
  
   Number of warnings: 1
