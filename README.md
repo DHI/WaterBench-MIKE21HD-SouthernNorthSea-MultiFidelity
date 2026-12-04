@@ -73,7 +73,7 @@ Some data from the parent repository is available here, while the large files ar
   </tbody>
 </table>
 
-## High-fidelity output
+## High-fidelity output 
 
 High-fidelity output data from the parent model is not included in this
 repository. Download it from the parent dataset on

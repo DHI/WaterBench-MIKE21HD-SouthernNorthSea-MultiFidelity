@@ -6,6 +6,7 @@ on:
       - main
     paths:
       - README.md  # Only trigger the workflow when README.md changes
+      - .publish/readme_for_pdf.py  # ... or the script that prepares it for PDF
   workflow_dispatch:  # Allow manual trigger
 
 permissions:
@@ -31,6 +32,12 @@ jobs:
         # an extra converter. Only the runner's copy of README.md is changed.
         run: |
           sed -i '/img\.shields\.io/d' README.md
+
+      - name: Convert HTML tables to Markdown
+        # LaTeX drops raw HTML tables. Merged cells are repeated in each row.
+        # Only the runner's copy of README.md is changed.
+        run: |
+          python3 .publish/readme_for_pdf.py README.md
 
       - name: Render README.md to PDF
         run: |
